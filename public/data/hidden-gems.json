@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T03:23:53.149266+00:00",
+  "generatedAt": "2026-11-29T02:10:34.197319+00:00",
   "methodologyVersion": "hidden-gems-free-v2",
   "dataSource": "free",
   "status": "ready",
@@ -116,7 +116,7 @@
         "評価倍率はテーマ中央値の0.97倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:21:19.333428+00:00"
+      "updatedAt": "2026-11-29T02:08:01.008625+00:00"
     },
     {
       "ticker": "012450.KS",
@@ -143,7 +143,7 @@
       "roic": 21.22424244450936,
       "forwardPE": 12.57598,
       "priceToSalesRatio": 1.1503923,
-      "marketCapUsd": 25275551591.379883,
+      "marketCapUsd": 25458027338.891113,
       "return3m": -39.0064397424103,
       "return6m": -47.00239808153477,
       "components": {
@@ -216,8 +216,8 @@
           {
             "id": "market-cap",
             "label": "時価総額",
-            "value": 25275551591.379883,
-            "score": 60.06751605066957,
+            "value": 25458027338.891113,
+            "score": 60.14561871327725,
             "detail": "規模が大きいほど発見済みとして評価"
           }
         ]
@@ -230,7 +230,7 @@
         "評価倍率はテーマ中央値の0.67倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:20:37.193338+00:00"
+      "updatedAt": "2026-11-29T02:07:18.054397+00:00"
     },
     {
       "ticker": "5803.T",
@@ -257,7 +257,7 @@
       "roic": 31.086378908921503,
       "forwardPE": 7.2629113,
       "priceToSalesRatio": 2.4435308,
-      "marketCapUsd": 22870325371.30725,
+      "marketCapUsd": 22836775656.810425,
       "return3m": -55.79360017538983,
       "return6m": -60.04697250831066,
       "components": {
@@ -330,8 +330,8 @@
           {
             "id": "market-cap",
             "label": "時価総額",
-            "value": 22870325371.30725,
-            "score": 58.981808581673015,
+            "value": 22836775656.810425,
+            "score": 58.96586963765292,
             "detail": "規模が大きいほど発見済みとして評価"
           }
         ]
@@ -344,7 +344,7 @@
         "評価倍率はテーマ中央値の0.37倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:22:05.359548+00:00"
+      "updatedAt": "2026-11-29T02:08:45.994980+00:00"
     },
     {
       "ticker": "8473.T",
@@ -371,7 +371,7 @@
       "roic": 16.551876105368603,
       "forwardPE": 6.684853,
       "priceToSalesRatio": 0.8571474,
-      "marketCapUsd": 11040186511.487488,
+      "marketCapUsd": 11023991066.104065,
       "return3m": -13.960890274712096,
       "return6m": -7.868862111248164,
       "components": {
@@ -444,8 +444,8 @@
           {
             "id": "market-cap",
             "label": "時価総額",
-            "value": 11040186511.487488,
-            "score": 51.07441025925345,
+            "value": 11023991066.104065,
+            "score": 51.05847131523337,
             "detail": "規模が大きいほど発見済みとして評価"
           }
         ]
@@ -458,7 +458,7 @@
         "評価倍率はテーマ中央値の1.00倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:21:17.340176+00:00"
+      "updatedAt": "2026-11-29T02:07:58.936529+00:00"
     },
     {
       "ticker": "6857.T",
@@ -489,7 +489,7 @@
       "roic": 76.17745096330866,
       "forwardPE": 111.828545,
       "priceToSalesRatio": 13.266145,
-      "marketCapUsd": 120523678656.49805,
+      "marketCapUsd": 120346875968.15039,
       "return3m": -22.829926172190806,
       "return6m": -4.076112636881526,
       "components": {
@@ -562,8 +562,8 @@
           {
             "id": "market-cap",
             "label": "時価総額",
-            "value": 120523678656.49805,
-            "score": 77.02680947144773,
+            "value": 120346875968.15039,
+            "score": 77.01087052742764,
             "detail": "規模が大きいほど発見済みとして評価"
           }
         ]
@@ -576,7 +576,7 @@
         "評価倍率はテーマ中央値の7.55倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:19:22.451205+00:00"
+      "updatedAt": "2026-11-29T02:05:59.096331+00:00"
     },
     {
       "ticker": "TSM",
@@ -605,7 +605,7 @@
       "priceToSalesRatio": 0.37060785,
       "marketCapUsd": 1832588279808.0,
       "return3m": -15.144682656769776,
-      "return6m": -15.135004904298382,
+      "return6m": -15.134998683953313,
       "components": {
         "fundamentals": [
           {
@@ -662,8 +662,8 @@
           {
             "id": "price-momentum",
             "label": "株価モメンタム",
-            "value": -15.139843780534079,
-            "score": 6.943080313522744,
+            "value": -15.139840670361544,
+            "score": 6.943084756626367,
             "detail": "3ヶ月と6ヶ月の騰落率"
           },
           {
@@ -690,7 +690,7 @@
         "評価倍率はテーマ中央値の1.02倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:19:18.306311+00:00"
+      "updatedAt": "2026-11-29T02:05:54.835297+00:00"
     },
     {
       "ticker": "6266.T",
@@ -717,7 +717,7 @@
       "roic": 18.769024845200672,
       "forwardPE": 7.827755,
       "priceToSalesRatio": 1.1051208,
-      "marketCapUsd": 204271954.41101837,
+      "marketCapUsd": 203972296.85744476,
       "return3m": -35.30259365994236,
       "return6m": -41.53645833333333,
       "components": {
@@ -790,8 +790,8 @@
           {
             "id": "market-cap",
             "label": "時価総額",
-            "value": 204271954.41101837,
-            "score": 7.7552186028364085,
+            "value": 203972296.85744476,
+            "score": 7.739279658816322,
             "detail": "規模が大きいほど発見済みとして評価"
           }
         ]
@@ -803,7 +803,7 @@
         "評価倍率はテーマ中央値の0.40倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:21:48.015566+00:00"
+      "updatedAt": "2026-11-29T02:08:29.149946+00:00"
     },
     {
       "ticker": "NVDA",
@@ -924,7 +924,7 @@
         "評価倍率はテーマ中央値の0.61倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:19:11.914094+00:00"
+      "updatedAt": "2026-11-29T02:05:48.587871+00:00"
     },
     {
       "ticker": "VRT",
@@ -1042,7 +1042,7 @@
         "評価倍率はテーマ中央値の0.63倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:19:43.660015+00:00"
+      "updatedAt": "2026-11-29T02:06:19.665894+00:00"
     },
     {
       "ticker": "ANET",
@@ -1156,7 +1156,7 @@
         "評価倍率はテーマ中央値の1.00倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:19:45.636509+00:00"
+      "updatedAt": "2026-11-29T02:06:21.591571+00:00"
     },
     {
       "ticker": "2330.TW",
@@ -1185,7 +1185,7 @@
       "priceToSalesRatio": 11.432688,
       "marketCapUsd": 1717380401305.4062,
       "return3m": -9.465134067296049,
-      "return6m": -4.684784351416789,
+      "return6m": -4.684774177033967,
       "components": {
         "fundamentals": [
           {
@@ -1242,8 +1242,8 @@
           {
             "id": "price-momentum",
             "label": "株価モメンタム",
-            "value": -7.074959209356418,
-            "score": 18.46434398663369,
+            "value": -7.074954122165008,
+            "score": 18.46435125404999,
             "detail": "3ヶ月と6ヶ月の騰落率"
           },
           {
@@ -1270,7 +1270,7 @@
         "評価倍率はテーマ中央値の0.98倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:19:20.386122+00:00"
+      "updatedAt": "2026-11-29T02:05:56.914686+00:00"
     },
     {
       "ticker": "PLTR",
@@ -1384,7 +1384,7 @@
         "評価倍率はテーマ中央値の3.33倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:19:33.134922+00:00"
+      "updatedAt": "2026-11-29T02:06:09.537423+00:00"
     },
     {
       "ticker": "ASML",
@@ -1413,7 +1413,7 @@
       "priceToSalesRatio": 12.945254,
       "marketCapUsd": 510994513920.0,
       "return3m": -21.730907980867986,
-      "return6m": -17.576949296292614,
+      "return6m": -17.57695555122824,
       "components": {
         "fundamentals": [
           {
@@ -1470,8 +1470,8 @@
           {
             "id": "price-momentum",
             "label": "株価モメンタム",
-            "value": -19.6539286385803,
-            "score": 0.4943876591709996,
+            "value": -19.653931766048114,
+            "score": 0.4943831913598373,
             "detail": "3ヶ月と6ヶ月の騰落率"
           },
           {
@@ -1498,7 +1498,7 @@
         "評価倍率はテーマ中央値の1.08倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:21:26.107446+00:00"
+      "updatedAt": "2026-11-29T02:08:07.390316+00:00"
     },
     {
       "ticker": "207940.KS",
@@ -1523,9 +1523,9 @@
       "revenueGrowthYoY": 30.305458155203024,
       "operatingMargin": 45.40781477529598,
       "roic": 22.873256519477703,
-      "forwardPE": 29.119719,
+      "forwardPE": 29.12397,
       "priceToSalesRatio": 12.240496,
-      "marketCapUsd": 48779229661.04297,
+      "marketCapUsd": 49131389192.0918,
       "return3m": -15.509693558474048,
       "return6m": -5.192982456140351,
       "components": {
@@ -1577,8 +1577,8 @@
           {
             "id": "valuation",
             "label": "相対バリュエーション",
-            "value": 1.1846078173968007,
-            "score": 59.230390869840036,
+            "value": 1.184780750653188,
+            "score": 59.2390375326594,
             "detail": "テーマ内PERまたはPSR中央値との比較"
           },
           {
@@ -1598,8 +1598,8 @@
           {
             "id": "market-cap",
             "label": "時価総額",
-            "value": 48779229661.04297,
-            "score": 67.20587343747071,
+            "value": 49131389192.0918,
+            "score": 67.28397610007839,
             "detail": "規模が大きいほど発見済みとして評価"
           }
         ]
@@ -1612,7 +1612,7 @@
         "評価倍率はテーマ中央値の1.18倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:22:43.966860+00:00"
+      "updatedAt": "2026-11-29T02:09:24.942946+00:00"
     },
     {
       "ticker": "AVGO",
@@ -1729,7 +1729,7 @@
         "評価倍率はテーマ中央値の1.09倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:19:13.931149+00:00"
+      "updatedAt": "2026-11-29T02:05:50.590784+00:00"
     },
     {
       "ticker": "LRCX",
@@ -1843,7 +1843,7 @@
         "評価倍率はテーマ中央値の0.81倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:21:21.491095+00:00"
+      "updatedAt": "2026-11-29T02:08:03.202355+00:00"
     },
     {
       "ticker": "NVO",
@@ -1956,12 +1956,12 @@
         "評価倍率はテーマ中央値の0.94倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:20:50.060630+00:00"
+      "updatedAt": "2026-11-29T02:07:30.936489+00:00"
     },
     {
       "ticker": "NFLX",
       "companyName": "Netflix, Inc.",
-      "businessSummary": "Netflix, Inc. provides entertainment services worldwide. The company offers television (TV) series, documentaries, feature films, games, and live programming across various genres and languages. It also provides members the ability to receive streaming content through a host of internet-connected devices, including TVs, digital video players, TV set-top boxes, and mobile devices. Netflix, Inc. was incorporated in 1997 and is headquartered in Los Gatos, California.",
+      "businessSummary": "Netflix, Inc. provides entertainment services worldwide. The company offers television (TV) series, documentaries, feature films, games, and live programming across various genres and languages. It also provides members the ability to receive streaming content through a host of internet-connected devices, including TVs, digital video players, TV set-top boxes, and mobile devices. The company comprises a 55-acre film and television production lot in Studio City, Los Angeles. Netflix, Inc. was incorporated in 1997 and is headquartered in Los Gatos, California.",
       "countryCode": "US",
       "countryName": "United States",
       "region": "us",
@@ -2070,7 +2070,7 @@
         "評価倍率はテーマ中央値の0.91倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:23:07.187033+00:00"
+      "updatedAt": "2026-11-29T02:09:48.187308+00:00"
     },
     {
       "ticker": "ENR.DE",
@@ -2098,8 +2098,8 @@
       "forwardPE": 13.433848,
       "priceToSalesRatio": 2.2919812,
       "marketCapUsd": 111261934174.86328,
-      "return3m": -17.709940900897497,
-      "return6m": -26.948053618407954,
+      "return3m": -15.523108336860153,
+      "return6m": -25.26962409204797,
       "components": {
         "fundamentals": [
           {
@@ -2156,7 +2156,7 @@
           {
             "id": "price-momentum",
             "label": "株価モメンタム",
-            "value": -22.328997259652724,
+            "value": -20.396366214454062,
             "score": 0.0,
             "detail": "3ヶ月と6ヶ月の騰落率"
           },
@@ -2184,7 +2184,7 @@
         "評価倍率はテーマ中央値の0.67倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:22:09.654061+00:00"
+      "updatedAt": "2026-11-29T02:08:50.184766+00:00"
     },
     {
       "ticker": "GOOGL",
@@ -2302,7 +2302,7 @@
         "評価倍率はテーマ中央値の0.88倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:19:31.064350+00:00"
+      "updatedAt": "2026-11-29T02:06:07.501801+00:00"
     },
     {
       "ticker": "6146.T",
@@ -2329,7 +2329,7 @@
       "roic": 74.33788732917279,
       "forwardPE": 32.536335,
       "priceToSalesRatio": 9.62077,
-      "marketCapUsd": 30164984345.10376,
+      "marketCapUsd": 30120733701.697998,
       "return3m": -27.65887926809345,
       "return6m": -36.3257123874364,
       "components": {
@@ -2402,8 +2402,8 @@
           {
             "id": "market-cap",
             "label": "時価総額",
-            "value": 30164984345.10376,
-            "score": 61.98757760660412,
+            "value": 30120733701.697998,
+            "score": 61.97163866258403,
             "detail": "規模が大きいほど発見済みとして評価"
           }
         ]
@@ -2415,7 +2415,7 @@
         "評価倍率はテーマ中央値の1.68倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:21:41.549402+00:00"
+      "updatedAt": "2026-11-29T02:08:22.384065+00:00"
     },
     {
       "ticker": "META",
@@ -2529,7 +2529,7 @@
         "評価倍率はテーマ中央値の1.00倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:23:05.170163+00:00"
+      "updatedAt": "2026-11-29T02:09:46.212962+00:00"
     },
     {
       "ticker": "7012.T",
@@ -2556,7 +2556,7 @@
       "roic": 12.80930369574453,
       "forwardPE": 2.7834256,
       "priceToSalesRatio": 0.57813257,
-      "marketCapUsd": 8709072321.964233,
+      "marketCapUsd": 8696296513.785278,
       "return3m": -38.17202752600109,
       "return6m": -49.863977637050986,
       "components": {
@@ -2629,8 +2629,8 @@
           {
             "id": "market-cap",
             "label": "時価総額",
-            "value": 8709072321.964233,
-            "score": 48.49929742597072,
+            "value": 8696296513.785278,
+            "score": 48.48335848195063,
             "detail": "規模が大きいほど発見済みとして評価"
           }
         ]
@@ -2642,7 +2642,7 @@
         "評価倍率はテーマ中央値の0.09倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:19:09.828464+00:00"
+      "updatedAt": "2026-11-29T02:05:46.493790+00:00"
     },
     {
       "ticker": "NOVO-B.CO",
@@ -2660,9 +2660,9 @@
       ],
       "primaryThemeId": "glp1-obesity",
       "primaryThemeName": "肥満症治療薬(GLP-1)",
-      "gemScore": 7,
+      "gemScore": 6,
       "fundamentalScore": 62,
-      "attentionScore": 55,
+      "attentionScore": 56,
       "revenueCagr5y": 20.42851902310494,
       "revenueGrowthYoY": 6.425897804086047,
       "operatingMargin": 41.30471358682991,
@@ -2670,8 +2670,8 @@
       "forwardPE": 12.419276,
       "priceToSalesRatio": 3.7056565,
       "marketCapUsd": 180915173995.89844,
-      "return3m": -5.181256570698762,
-      "return6m": 1.127449201559902,
+      "return3m": -4.5253446985960775,
+      "return6m": 4.552259010577122,
       "components": {
         "fundamentals": [
           {
@@ -2728,8 +2728,8 @@
           {
             "id": "price-momentum",
             "label": "株価モメンタム",
-            "value": -2.0269036845694304,
-            "score": 25.675851879186528,
+            "value": 0.013457155990522107,
+            "score": 28.59065307998646,
             "detail": "3ヶ月と6ヶ月の騰落率"
           },
           {
@@ -2755,7 +2755,7 @@
         "評価倍率はテーマ中央値の1.00倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:20:52.169015+00:00"
+      "updatedAt": "2026-11-29T02:07:33.193955+00:00"
     },
     {
       "ticker": "MSFT",
@@ -2873,7 +2873,7 @@
         "評価倍率はテーマ中央値の1.00倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:19:29.055208+00:00"
+      "updatedAt": "2026-11-29T02:06:05.582776+00:00"
     },
     {
       "ticker": "LLY",
@@ -2991,7 +2991,7 @@
         "評価倍率はテーマ中央値の2.19倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:20:48.004009+00:00"
+      "updatedAt": "2026-11-29T02:07:28.785047+00:00"
     },
     {
       "ticker": "6920.T",
@@ -3018,7 +3018,7 @@
       "roic": 48.66131973486686,
       "forwardPE": 30.76444,
       "priceToSalesRatio": 13.910377,
-      "marketCapUsd": 18923425668.500977,
+      "marketCapUsd": 18895665874.174805,
       "return3m": -3.476012640045964,
       "return6m": -21.587846116148,
       "components": {
@@ -3091,8 +3091,8 @@
           {
             "id": "market-cap",
             "label": "時価総額",
-            "value": 18923425668.500977,
-            "score": 56.92499396530268,
+            "value": 18895665874.174805,
+            "score": 56.9090550212826,
             "detail": "規模が大きいほど発見済みとして評価"
           }
         ]
@@ -3104,7 +3104,7 @@
         "評価倍率はテーマ中央値の1.59倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:21:32.705990+00:00"
+      "updatedAt": "2026-11-29T02:08:13.774488+00:00"
     },
     {
       "ticker": "ISRG",
@@ -3218,7 +3218,7 @@
         "評価倍率はテーマ中央値の1.06倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:20:07.261743+00:00"
+      "updatedAt": "2026-11-29T02:06:48.442112+00:00"
     },
     {
       "ticker": "CCJ",
@@ -3335,7 +3335,7 @@
         "評価倍率はテーマ中央値の2.52倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:19:54.160299+00:00"
+      "updatedAt": "2026-11-29T02:06:35.713421+00:00"
     },
     {
       "ticker": "4568.T",
@@ -3362,7 +3362,7 @@
       "roic": 16.02667352802441,
       "forwardPE": 20.005573,
       "priceToSalesRatio": 2.260537,
-      "marketCapUsd": 32853720904.954834,
+      "marketCapUsd": 32805526008.790283,
       "return3m": 2.297221924142718,
       "return6m": 8.26345365559157,
       "components": {
@@ -3435,8 +3435,8 @@
           {
             "id": "market-cap",
             "label": "時価総額",
-            "value": 32853720904.954834,
-            "score": 62.91461408634207,
+            "value": 32805526008.790283,
+            "score": 62.89867514232198,
             "detail": "規模が大きいほど発見済みとして評価"
           }
         ]
@@ -3448,7 +3448,7 @@
         "評価倍率はテーマ中央値の0.78倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:20:43.668975+00:00"
+      "updatedAt": "2026-11-29T02:07:24.289260+00:00"
     },
     {
       "ticker": "ORCL",
@@ -3562,7 +3562,7 @@
         "評価倍率はテーマ中央値の0.48倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:23:03.046132+00:00"
+      "updatedAt": "2026-11-29T02:09:44.242195+00:00"
     },
     {
       "ticker": "BWXT",
@@ -3676,7 +3676,7 @@
         "評価倍率はテーマ中央値の1.12倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:22:07.393361+00:00"
+      "updatedAt": "2026-11-29T02:08:48.205716+00:00"
     },
     {
       "ticker": "PLD",
@@ -3705,7 +3705,7 @@
       "priceToSalesRatio": 12.4755945,
       "marketCapUsd": 123429797888.0,
       "return3m": -9.056203120979436,
-      "return6m": -10.164791202497653,
+      "return6m": -10.164781502299979,
       "components": {
         "fundamentals": [
           {
@@ -3762,8 +3762,8 @@
           {
             "id": "price-momentum",
             "label": "株価モメンタム",
-            "value": -9.610497161738545,
-            "score": 14.842146911802079,
+            "value": -9.610492311639707,
+            "score": 14.842153840514705,
             "detail": "3ヶ月と6ヶ月の騰落率"
           },
           {
@@ -3789,7 +3789,7 @@
         "評価倍率はテーマ中央値の1.00倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:23:50.136059+00:00"
+      "updatedAt": "2026-11-29T02:10:31.209472+00:00"
     },
     {
       "ticker": "COIN",
@@ -3906,7 +3906,7 @@
         "評価倍率はテーマ中央値の6.32倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:21:11.010487+00:00"
+      "updatedAt": "2026-11-29T02:07:52.662894+00:00"
     },
     {
       "ticker": "GE",
@@ -4020,7 +4020,7 @@
         "評価倍率はテーマ中央値の1.76倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:23:30.974754+00:00"
+      "updatedAt": "2026-11-29T02:10:11.874532+00:00"
     },
     {
       "ticker": "4543.T",
@@ -4047,7 +4047,7 @@
       "roic": 7.985544795503781,
       "forwardPE": 25.905922,
       "priceToSalesRatio": 3.1861079,
-      "marketCapUsd": 24432702342.95349,
+      "marketCapUsd": 24396860693.362427,
       "return3m": 2.442852800631348,
       "return6m": 13.871699627578007,
       "components": {
@@ -4120,8 +4120,8 @@
           {
             "id": "market-cap",
             "label": "時価総額",
-            "value": 24432702342.95349,
-            "score": 59.69928760324267,
+            "value": 24396860693.362427,
+            "score": 59.68334865922258,
             "detail": "規模が大きいほど発見済みとして評価"
           }
         ]
@@ -4133,7 +4133,7 @@
         "評価倍率はテーマ中央値の1.05倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:22:46.081224+00:00"
+      "updatedAt": "2026-11-29T02:09:27.157591+00:00"
     },
     {
       "ticker": "AMD",
@@ -4251,7 +4251,7 @@
         "評価倍率はテーマ中央値の1.62倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:19:16.063773+00:00"
+      "updatedAt": "2026-11-29T02:05:52.732684+00:00"
     },
     {
       "ticker": "UNH",
@@ -4365,7 +4365,7 @@
         "評価倍率はテーマ中央値の0.63倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:23:20.007796+00:00"
+      "updatedAt": "2026-11-29T02:10:01.019724+00:00"
     },
     {
       "ticker": "AMZN",
@@ -4479,7 +4479,7 @@
         "評価倍率はテーマ中央値の1.00倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:23:09.218841+00:00"
+      "updatedAt": "2026-11-29T02:09:50.281468+00:00"
     },
     {
       "ticker": "PANW",
@@ -4597,7 +4597,7 @@
         "評価倍率はテーマ中央値の1.27倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:20:24.111430+00:00"
+      "updatedAt": "2026-11-29T02:07:05.428887+00:00"
     },
     {
       "ticker": "7203.T",
@@ -4624,7 +4624,7 @@
       "roic": 4.381784680940909,
       "forwardPE": 10.437357,
       "priceToSalesRatio": 0.7491001,
-      "marketCapUsd": 249337875790.50195,
+      "marketCapUsd": 248972108604.8496,
       "return3m": 10.131821798114892,
       "return6m": 13.734953520505108,
       "components": {
@@ -4697,8 +4697,8 @@
           {
             "id": "market-cap",
             "label": "時価総額",
-            "value": 249337875790.50195,
-            "score": 84.91970638070345,
+            "value": 248972108604.8496,
+            "score": 84.90376743668337,
             "detail": "規模が大きいほど発見済みとして評価"
           }
         ]
@@ -4710,7 +4710,7 @@
         "評価倍率はテーマ中央値の1.06倍"
       ],
       "sourceName": "Yahoo Finance via yfinance",
-      "updatedAt": "2026-11-28T03:20:20.013093+00:00"
+      "updatedAt": "2026-11-29T02:07:01.213517+00:00"
     }
   ],
   "evaluatedCompanies": 141,
@@ -40702,6 +40702,300 @@
           "price": 3384.0
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "generatedAt": "2026-11-29T02:10:34.197319+00:00",
+      "methodologyVersion": "hidden-gems-free-v2",
+      "entries": [
+        {
+          "ticker": "RMBS",
+          "gemScore": 50,
+          "fundamentalScore": 79,
+          "attentionScore": 29,
+          "price": 73.41000366210938
+        },
+        {
+          "ticker": "012450.KS",
+          "gemScore": 40,
+          "fundamentalScore": 76,
+          "attentionScore": 36,
+          "price": 663000.0
+        },
+        {
+          "ticker": "5803.T",
+          "gemScore": 37,
+          "fundamentalScore": 63,
+          "attentionScore": 26,
+          "price": 2199.5
+        },
+        {
+          "ticker": "8473.T",
+          "gemScore": 34,
+          "fundamentalScore": 68,
+          "attentionScore": 34,
+          "price": 2720.0
+        },
+        {
+          "ticker": "6857.T",
+          "gemScore": 33,
+          "fundamentalScore": 95,
+          "attentionScore": 62,
+          "price": 26585.0
+        },
+        {
+          "ticker": "TSM",
+          "gemScore": 32,
+          "fundamentalScore": 83,
+          "attentionScore": 51,
+          "price": 353.3399963378906
+        },
+        {
+          "ticker": "6266.T",
+          "gemScore": 32,
+          "fundamentalScore": 40,
+          "attentionScore": 8,
+          "price": 2245.0
+        },
+        {
+          "ticker": "NVDA",
+          "gemScore": 30,
+          "fundamentalScore": 79,
+          "attentionScore": 49,
+          "price": 150.49000549316406
+        },
+        {
+          "ticker": "VRT",
+          "gemScore": 28,
+          "fundamentalScore": 72,
+          "attentionScore": 44,
+          "price": 178.7100067138672
+        },
+        {
+          "ticker": "ANET",
+          "gemScore": 25,
+          "fundamentalScore": 84,
+          "attentionScore": 59,
+          "price": 174.72999572753906
+        },
+        {
+          "ticker": "2330.TW",
+          "gemScore": 23,
+          "fundamentalScore": 83,
+          "attentionScore": 60,
+          "price": 2180.0
+        },
+        {
+          "ticker": "PLTR",
+          "gemScore": 23,
+          "fundamentalScore": 100,
+          "attentionScore": 77,
+          "price": 172.1699981689453
+        },
+        {
+          "ticker": "ASML",
+          "gemScore": 23,
+          "fundamentalScore": 69,
+          "attentionScore": 46,
+          "price": 1325.8199462890625
+        },
+        {
+          "ticker": "207940.KS",
+          "gemScore": 23,
+          "fundamentalScore": 77,
+          "attentionScore": 54,
+          "price": 1351000.0
+        },
+        {
+          "ticker": "AVGO",
+          "gemScore": 20,
+          "fundamentalScore": 76,
+          "attentionScore": 56,
+          "price": 312.3399963378906
+        },
+        {
+          "ticker": "LRCX",
+          "gemScore": 20,
+          "fundamentalScore": 69,
+          "attentionScore": 49,
+          "price": 192.69000244140625
+        },
+        {
+          "ticker": "NVO",
+          "gemScore": 19,
+          "fundamentalScore": 62,
+          "attentionScore": 43,
+          "price": 41.06999969482422
+        },
+        {
+          "ticker": "NFLX",
+          "gemScore": 14,
+          "fundamentalScore": 65,
+          "attentionScore": 51,
+          "price": 60.93000030517578
+        },
+        {
+          "ticker": "ENR.DE",
+          "gemScore": 13,
+          "fundamentalScore": 57,
+          "attentionScore": 44,
+          "price": 119.18000030517578
+        },
+        {
+          "ticker": "GOOGL",
+          "gemScore": 12,
+          "fundamentalScore": 65,
+          "attentionScore": 53,
+          "price": 274.9599914550781
+        },
+        {
+          "ticker": "6146.T",
+          "gemScore": 9,
+          "fundamentalScore": 60,
+          "attentionScore": 51,
+          "price": 44280.0
+        },
+        {
+          "ticker": "META",
+          "gemScore": 9,
+          "fundamentalScore": 74,
+          "attentionScore": 65,
+          "price": 628.9600219726562
+        },
+        {
+          "ticker": "7012.T",
+          "gemScore": 8,
+          "fundamentalScore": 28,
+          "attentionScore": 20,
+          "price": 1588.0
+        },
+        {
+          "ticker": "NOVO-B.CO",
+          "gemScore": 6,
+          "fundamentalScore": 62,
+          "attentionScore": 56,
+          "price": 280.6000061035156
+        },
+        {
+          "ticker": "MSFT",
+          "gemScore": 5,
+          "fundamentalScore": 70,
+          "attentionScore": 65,
+          "price": 492.8500061035156
+        },
+        {
+          "ticker": "LLY",
+          "gemScore": 5,
+          "fundamentalScore": 93,
+          "attentionScore": 88,
+          "price": 1392.3800048828125
+        },
+        {
+          "ticker": "6920.T",
+          "gemScore": 3,
+          "fundamentalScore": 52,
+          "attentionScore": 49,
+          "price": 33600.0
+        },
+        {
+          "ticker": "ISRG",
+          "gemScore": 2,
+          "fundamentalScore": 66,
+          "attentionScore": 64,
+          "price": 430.17999267578125
+        },
+        {
+          "ticker": "CCJ",
+          "gemScore": 1,
+          "fundamentalScore": 49,
+          "attentionScore": 48,
+          "price": 63.970001220703125
+        },
+        {
+          "ticker": "4568.T",
+          "gemScore": 0,
+          "fundamentalScore": 46,
+          "attentionScore": 46,
+          "price": 2872.0
+        },
+        {
+          "ticker": "ORCL",
+          "gemScore": -1,
+          "fundamentalScore": 44,
+          "attentionScore": 45,
+          "price": 107.12999725341797
+        },
+        {
+          "ticker": "BWXT",
+          "gemScore": -2,
+          "fundamentalScore": 36,
+          "attentionScore": 38,
+          "price": 116.56999969482422
+        },
+        {
+          "ticker": "PLD",
+          "gemScore": -4,
+          "fundamentalScore": 40,
+          "attentionScore": 44,
+          "price": 126.94999694824219
+        },
+        {
+          "ticker": "COIN",
+          "gemScore": -5,
+          "fundamentalScore": 57,
+          "attentionScore": 62,
+          "price": 107.04000091552734
+        },
+        {
+          "ticker": "GE",
+          "gemScore": -5,
+          "fundamentalScore": 61,
+          "attentionScore": 66,
+          "price": 323.94000244140625
+        },
+        {
+          "ticker": "4543.T",
+          "gemScore": -10,
+          "fundamentalScore": 38,
+          "attentionScore": 48,
+          "price": 2638.0
+        },
+        {
+          "ticker": "AMD",
+          "gemScore": -17,
+          "fundamentalScore": 49,
+          "attentionScore": 66,
+          "price": 424.5400085449219
+        },
+        {
+          "ticker": "UNH",
+          "gemScore": -17,
+          "fundamentalScore": 32,
+          "attentionScore": 49,
+          "price": 351.4100036621094
+        },
+        {
+          "ticker": "AMZN",
+          "gemScore": -18,
+          "fundamentalScore": 43,
+          "attentionScore": 61,
+          "price": 254.1199951171875
+        },
+        {
+          "ticker": "PANW",
+          "gemScore": -32,
+          "fundamentalScore": 39,
+          "attentionScore": 71,
+          "price": 366.760009765625
+        },
+        {
+          "ticker": "7203.T",
+          "gemScore": -37,
+          "fundamentalScore": 22,
+          "attentionScore": 59,
+          "price": 3384.0
+        }
+      ]
     }
   ],
   "disclaimer": "これは状態の可視化であり、推奨ではありません。注目が低いことには、構造変化やガバナンス問題などの理由がある場合もあります。Gem Scoreは実態と注目の乖離であり、価格上昇の予測ではありません。",
@@ -40785,7 +41079,7 @@
       "roic": -40.55819411211512,
       "roe": 6.903,
       "dividendYield": 0.0,
-      "institutionalOwnership": 41.445,
+      "institutionalOwnership": 41.457,
       "shortInterest": 11.40631453860101,
       "beta": 3.409,
       "analystCoverage": 14,
@@ -40794,7 +41088,7 @@
       "debtToEquity": 0.007901267450573323,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:18:52.971898+00:00",
+      "updatedAt": "2026-11-29T02:05:29.932166+00:00",
       "fundamentalScore": 62,
       "attentionScore": 23,
       "gemScore": 39,
@@ -40946,7 +41240,7 @@
       "roic": -77.06522233853717,
       "roe": -8.939,
       "dividendYield": 0.0,
-      "institutionalOwnership": 50.738996,
+      "institutionalOwnership": 50.735,
       "shortInterest": 20.137117177724363,
       "beta": 2.153,
       "analystCoverage": 13,
@@ -40955,7 +41249,7 @@
       "debtToEquity": 0.0131215912149235,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:18:55.180978+00:00",
+      "updatedAt": "2026-11-29T02:05:31.879871+00:00",
       "fundamentalScore": 11,
       "attentionScore": 44,
       "gemScore": -33,
@@ -41114,7 +41408,7 @@
       "roic": -707.5737997501338,
       "roe": -18.375,
       "dividendYield": 0.0,
-      "institutionalOwnership": 54.807997,
+      "institutionalOwnership": 54.80199999999999,
       "shortInterest": 23.22831562913157,
       "beta": 2.334,
       "analystCoverage": 17,
@@ -41123,7 +41417,7 @@
       "debtToEquity": 0.05099210307076728,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:18:57.206127+00:00",
+      "updatedAt": "2026-11-29T02:05:33.996919+00:00",
       "fundamentalScore": 62,
       "attentionScore": 45,
       "gemScore": 17,
@@ -41267,7 +41561,7 @@
       "peRatio": 18.73337,
       "priceToSalesRatio": 3.3558362,
       "return3m": 6.029678345677898,
-      "return6m": -15.518050564965147,
+      "return6m": -15.518059344795349,
       "price": 248.0800018310547,
       "revenueCagrYears": 3,
       "revenueCagr5y": 3.718179905928398,
@@ -41281,8 +41575,8 @@
       "grossMargin": 57.965,
       "roic": 15.080035732393346,
       "roe": 34.769002,
-      "dividendYield": 2.78,
-      "institutionalOwnership": 64.60299499999999,
+      "dividendYield": 2.72,
+      "institutionalOwnership": 64.606005,
       "shortInterest": 1.9043741186080438,
       "beta": 0.764,
       "analystCoverage": 24,
@@ -41291,7 +41585,7 @@
       "debtToEquity": 1.978896103896104,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:18:59.496069+00:00",
+      "updatedAt": "2026-11-29T02:05:36.002722+00:00",
       "fundamentalScore": 41,
       "attentionScore": 54,
       "gemScore": -13,
@@ -41351,8 +41645,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -4.744186109643625,
-          "score": 21.79401984336625,
+          "value": -4.744190499558725,
+          "score": 21.794013572058965,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -41463,7 +41757,7 @@
       "debtToEquity": 0.14748927609425655,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:01.397990+00:00",
+      "updatedAt": "2026-11-29T02:05:38.112656+00:00",
       "fundamentalScore": 50,
       "attentionScore": 57,
       "gemScore": -7,
@@ -41622,7 +41916,7 @@
       "roic": null,
       "roe": -28.081,
       "dividendYield": 0.0,
-      "institutionalOwnership": 92.257005,
+      "institutionalOwnership": 92.233,
       "shortInterest": 20.660639925767306,
       "beta": 1.907,
       "analystCoverage": 11,
@@ -41631,7 +41925,7 @@
       "debtToEquity": -0.49730540882553775,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:03.399283+00:00",
+      "updatedAt": "2026-11-29T02:05:40.379612+00:00",
       "fundamentalScore": 50,
       "attentionScore": 29,
       "gemScore": 21,
@@ -41794,7 +42088,7 @@
       "roic": -878.5971721652343,
       "roe": -71.970004,
       "dividendYield": 0.0,
-      "institutionalOwnership": 81.503,
+      "institutionalOwnership": 81.49199499999999,
       "shortInterest": 10.327888042207842,
       "beta": 2.27,
       "analystCoverage": 12,
@@ -41803,7 +42097,7 @@
       "debtToEquity": 2.454373218844033,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:05.535068+00:00",
+      "updatedAt": "2026-11-29T02:05:42.445903+00:00",
       "fundamentalScore": 31,
       "attentionScore": 46,
       "gemScore": -15,
@@ -41951,7 +42245,7 @@
       "marketCapLocal": 9220551344128.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 57888582069.17822,
+      "marketCapUsd": 57803662184.151855,
       "peRatio": 29.599655,
       "priceToSalesRatio": 1.712673,
       "return3m": -30.393986414244488,
@@ -41969,7 +42263,7 @@
       "grossMargin": 21.948999,
       "roic": 9.696583488407875,
       "roe": 14.739000999999998,
-      "dividendYield": 1.14,
+      "dividendYield": 1.09,
       "institutionalOwnership": 44.637,
       "shortInterest": null,
       "beta": 0.416,
@@ -41979,7 +42273,7 @@
       "debtToEquity": 0.28370447644635083,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:07.728046+00:00",
+      "updatedAt": "2026-11-29T02:05:44.485840+00:00",
       "fundamentalScore": 26,
       "attentionScore": 39,
       "gemScore": -13,
@@ -42053,8 +42347,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 57888582069.17822,
-          "score": 69.06482280072075,
+          "value": 57803662184.151855,
+          "score": 69.04888385670066,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -42119,7 +42413,7 @@
       "marketCapLocal": 1387189764096.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 8709072321.964233,
+      "marketCapUsd": 8696296513.785278,
       "peRatio": 2.7834256,
       "priceToSalesRatio": 0.57813257,
       "return3m": -38.17202752600109,
@@ -42137,8 +42431,8 @@
       "grossMargin": 20.368999,
       "roic": 12.80930369574453,
       "roe": 13.011000000000001,
-      "dividendYield": 2.63,
-      "institutionalOwnership": 46.508,
+      "dividendYield": 2.47,
+      "institutionalOwnership": 46.506,
       "shortInterest": null,
       "beta": 0.988,
       "analystCoverage": 14,
@@ -42147,7 +42441,7 @@
       "debtToEquity": null,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:09.828464+00:00",
+      "updatedAt": "2026-11-29T02:05:46.493790+00:00",
       "fundamentalScore": 28,
       "attentionScore": 20,
       "gemScore": 8,
@@ -42221,8 +42515,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 8709072321.964233,
-          "score": 48.49929742597072,
+          "value": 8696296513.785278,
+          "score": 48.48335848195063,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ]
@@ -42312,8 +42606,8 @@
       "grossMargin": 74.921,
       "roic": 104.6318140841013,
       "roe": 117.364,
-      "dividendYield": 0.67,
-      "institutionalOwnership": 71.595,
+      "dividendYield": 0.66,
+      "institutionalOwnership": 71.597,
       "shortInterest": 1.264448113637305,
       "beta": 2.247,
       "analystCoverage": 59,
@@ -42322,7 +42616,7 @@
       "debtToEquity": 0.07018748450344262,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:11.914094+00:00",
+      "updatedAt": "2026-11-29T02:05:48.587871+00:00",
       "fundamentalScore": 79,
       "attentionScore": 49,
       "gemScore": 30,
@@ -42476,8 +42770,8 @@
       "grossMargin": 75.515,
       "roic": 20.01919385796545,
       "roe": 44.245000000000005,
-      "dividendYield": 0.86,
-      "institutionalOwnership": 79.669,
+      "dividendYield": 0.83,
+      "institutionalOwnership": 79.671997,
       "shortInterest": 1.2112422545353754,
       "beta": 1.508,
       "analystCoverage": 47,
@@ -42486,7 +42780,7 @@
       "debtToEquity": 0.8012596565467697,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:13.931149+00:00",
+      "updatedAt": "2026-11-29T02:05:50.590784+00:00",
       "fundamentalScore": 76,
       "attentionScore": 56,
       "gemScore": 20,
@@ -42648,7 +42942,7 @@
       "roic": 6.561978185952322,
       "roe": 11.959999999999999,
       "dividendYield": 0.0,
-      "institutionalOwnership": 75.32900000000001,
+      "institutionalOwnership": 75.333,
       "shortInterest": 2.9612768702065195,
       "beta": 2.542,
       "analystCoverage": 49,
@@ -42657,7 +42951,7 @@
       "debtToEquity": 0.0610644613406562,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:16.063773+00:00",
+      "updatedAt": "2026-11-29T02:05:52.732684+00:00",
       "fundamentalScore": 49,
       "attentionScore": 66,
       "gemScore": -17,
@@ -42800,7 +43094,7 @@
       "peRatio": 15.090139,
       "priceToSalesRatio": 0.37060785,
       "return3m": -15.144682656769776,
-      "return6m": -15.135004904298382,
+      "return6m": -15.134998683953313,
       "price": 353.3399963378906,
       "revenueCagrYears": 3,
       "revenueCagr5y": 18.937972542772897,
@@ -42814,8 +43108,8 @@
       "grossMargin": 65.846,
       "roic": 48.83658827587483,
       "roe": 41.86,
-      "dividendYield": 1.1,
-      "institutionalOwnership": 15.42,
+      "dividendYield": 1.07,
+      "institutionalOwnership": 15.421000000000001,
       "shortInterest": 0.6436508401493471,
       "beta": 1.233,
       "analystCoverage": 20,
@@ -42824,7 +43118,7 @@
       "debtToEquity": 0.19880018794261936,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:18.306311+00:00",
+      "updatedAt": "2026-11-29T02:05:54.835297+00:00",
       "fundamentalScore": 83,
       "attentionScore": 51,
       "gemScore": 32,
@@ -42884,8 +43178,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -15.139843780534079,
-          "score": 6.943080313522744,
+          "value": -15.139840670361544,
+          "score": 6.943084756626367,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -42967,7 +43261,7 @@
       "peRatio": 14.537886,
       "priceToSalesRatio": 11.432688,
       "return3m": -9.465134067296049,
-      "return6m": -4.684784351416789,
+      "return6m": -4.684774177033967,
       "price": 2180.0,
       "revenueCagrYears": 3,
       "revenueCagr5y": 18.937972542772897,
@@ -42981,8 +43275,8 @@
       "grossMargin": 65.846,
       "roic": 48.83658827587483,
       "roe": 41.86,
-      "dividendYield": 1.12,
-      "institutionalOwnership": 43.365002000000004,
+      "dividendYield": 1.1,
+      "institutionalOwnership": 43.363,
       "shortInterest": null,
       "beta": 1.233,
       "analystCoverage": 35,
@@ -42991,7 +43285,7 @@
       "debtToEquity": 0.19880018794261936,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:20.386122+00:00",
+      "updatedAt": "2026-11-29T02:05:56.914686+00:00",
       "fundamentalScore": 83,
       "attentionScore": 60,
       "gemScore": 23,
@@ -43051,8 +43345,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -7.074959209356418,
-          "score": 18.46434398663369,
+          "value": -7.074954122165008,
+          "score": 18.46435125404999,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -43134,7 +43428,7 @@
       "marketCapLocal": 19197132275712.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 120523678656.49805,
+      "marketCapUsd": 120346875968.15039,
       "peRatio": 111.828545,
       "priceToSalesRatio": 13.266145,
       "return3m": -22.829926172190806,
@@ -43152,8 +43446,8 @@
       "grossMargin": 68.152,
       "roic": 76.17745096330866,
       "roe": 65.352,
-      "dividendYield": 0.39,
-      "institutionalOwnership": 66.43,
+      "dividendYield": 0.37,
+      "institutionalOwnership": 66.420996,
       "shortInterest": null,
       "beta": 1.253,
       "analystCoverage": 21,
@@ -43162,7 +43456,7 @@
       "debtToEquity": 0.025375568977261016,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:22.451205+00:00",
+      "updatedAt": "2026-11-29T02:05:59.096331+00:00",
       "fundamentalScore": 95,
       "attentionScore": 62,
       "gemScore": 33,
@@ -43236,8 +43530,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 120523678656.49805,
-          "score": 77.02680947144773,
+          "value": 120346875968.15039,
+          "score": 77.01087052742764,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ]
@@ -43305,7 +43599,7 @@
       "marketCapLocal": 18606542815232.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 116815832436.00488,
+      "marketCapUsd": 116644468987.37402,
       "peRatio": 6.420872,
       "priceToSalesRatio": 6.3474965,
       "return3m": -24.922755604449826,
@@ -43323,8 +43617,8 @@
       "grossMargin": 46.366,
       "roic": 30.68454904675404,
       "roe": 33.804,
-      "dividendYield": 1.98,
-      "institutionalOwnership": 55.784,
+      "dividendYield": 1.9,
+      "institutionalOwnership": 55.769999999999996,
       "shortInterest": null,
       "beta": 1.355,
       "analystCoverage": 23,
@@ -43333,7 +43627,7 @@
       "debtToEquity": null,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:24.654261+00:00",
+      "updatedAt": "2026-11-29T02:06:01.257791+00:00",
       "fundamentalScore": 49,
       "attentionScore": 37,
       "gemScore": 12,
@@ -43407,8 +43701,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 116815832436.00488,
-          "score": 76.6875427033161,
+          "value": 116644468987.37402,
+          "score": 76.67160375929602,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -43466,11 +43760,11 @@
       "marketCapLocal": 1166286155415552.0,
       "marketCapCurrency": "KRW",
       "financialCurrency": "KRW",
-      "marketCapUsd": 868075975062.5625,
+      "marketCapUsd": 874343011881.6562,
       "peRatio": 2.3112648,
       "priceToSalesRatio": 1.961914,
       "return3m": -30.323170791753302,
-      "return6m": -38.99469620450827,
+      "return6m": -38.99470269816875,
       "price": 179100.0,
       "revenueCagrYears": 3,
       "revenueCagr5y": 3.34704949871083,
@@ -43484,7 +43778,7 @@
       "grossMargin": 64.045995,
       "roic": 12.305758477158347,
       "roe": 41.577,
-      "dividendYield": 10.74,
+      "dividendYield": 10.28,
       "institutionalOwnership": 46.842998,
       "shortInterest": null,
       "beta": 1.576,
@@ -43494,7 +43788,7 @@
       "debtToEquity": 0.05948232515149686,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:26.819247+00:00",
+      "updatedAt": "2026-11-29T02:06:03.426009+00:00",
       "fundamentalScore": 46,
       "attentionScore": 42,
       "gemScore": 4,
@@ -43554,7 +43848,7 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -34.658933498130786,
+          "value": -34.658936744961025,
           "score": 0.0,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
@@ -43568,8 +43862,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 868075975062.5625,
-          "score": 98.46394342049771,
+          "value": 874343011881.6562,
+          "score": 98.54204608310539,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -43650,7 +43944,7 @@
       "roic": 29.61146969496653,
       "roe": 34.221000000000004,
       "dividendYield": 0.8,
-      "institutionalOwnership": 76.922995,
+      "institutionalOwnership": 76.928,
       "shortInterest": 0.9009447911916219,
       "beta": 1.045,
       "analystCoverage": 54,
@@ -43659,7 +43953,7 @@
       "debtToEquity": 0.12845314170624364,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:29.055208+00:00",
+      "updatedAt": "2026-11-29T02:06:05.582776+00:00",
       "fundamentalScore": 70,
       "attentionScore": 65,
       "gemScore": 5,
@@ -43814,7 +44108,7 @@
       "roic": 30.882421939696375,
       "roe": 44.285999999999994,
       "dividendYield": 0.32,
-      "institutionalOwnership": 80.825996,
+      "institutionalOwnership": 80.829,
       "shortInterest": 1.3357508152173914,
       "beta": 1.226,
       "analystCoverage": 54,
@@ -43823,7 +44117,7 @@
       "debtToEquity": 0.14277870757227312,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:31.064350+00:00",
+      "updatedAt": "2026-11-29T02:06:07.501801+00:00",
       "fundamentalScore": 65,
       "attentionScore": 53,
       "gemScore": 12,
@@ -43981,7 +44275,7 @@
       "roic": 317.2759280542087,
       "roe": 40.907001,
       "dividendYield": 0.0,
-      "institutionalOwnership": 66.586,
+      "institutionalOwnership": 66.668,
       "shortInterest": 2.336780213836597,
       "beta": 1.61,
       "analystCoverage": 29,
@@ -43990,7 +44284,7 @@
       "debtToEquity": 0.031045035864408873,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:33.134922+00:00",
+      "updatedAt": "2026-11-29T02:06:09.537423+00:00",
       "fundamentalScore": 100,
       "attentionScore": 77,
       "gemScore": 23,
@@ -44141,7 +44435,7 @@
       "roic": -225.82175507057102,
       "roe": -48.063,
       "dividendYield": 0.0,
-      "institutionalOwnership": 83.887,
+      "institutionalOwnership": 83.88999700000001,
       "shortInterest": 4.976777210884354,
       "beta": 1.322,
       "analystCoverage": 47,
@@ -44150,7 +44444,7 @@
       "debtToEquity": 1.42461990060818,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:35.288761+00:00",
+      "updatedAt": "2026-11-29T02:06:11.512434+00:00",
       "fundamentalScore": 46,
       "attentionScore": 72,
       "gemScore": -26,
@@ -44290,7 +44584,7 @@
       "marketCapLocal": 17009580441600.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 106789763063.67188,
+      "marketCapUsd": 106633107397.26562,
       "peRatio": 10.107013,
       "priceToSalesRatio": 2.0501266,
       "return3m": -39.95716036375871,
@@ -44308,8 +44602,8 @@
       "grossMargin": 51.25999999999999,
       "roic": -0.012284708048288415,
       "roe": 9.764000000000001,
-      "dividendYield": 0.38,
-      "institutionalOwnership": 36.742002,
+      "dividendYield": 0.37,
+      "institutionalOwnership": 36.754,
       "shortInterest": null,
       "beta": 0.986,
       "analystCoverage": 18,
@@ -44318,7 +44612,7 @@
       "debtToEquity": 1.4563513661441272,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:37.313030+00:00",
+      "updatedAt": "2026-11-29T02:06:13.550922+00:00",
       "fundamentalScore": 14,
       "attentionScore": 35,
       "gemScore": -21,
@@ -44392,8 +44686,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 106789763063.67188,
-          "score": 75.71324057338954,
+          "value": 106633107397.26562,
+          "score": 75.69730162936945,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -44484,7 +44778,7 @@
       "grossMargin": 51.995999999999995,
       "roic": 5.221826877265685,
       "roe": 11.450000000000001,
-      "dividendYield": 2.11,
+      "dividendYield": 2.1,
       "institutionalOwnership": 100.88900000000001,
       "shortInterest": 1.6237885767490259,
       "beta": 0.966,
@@ -44494,7 +44788,7 @@
       "debtToEquity": 1.6053970048036168,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:39.353228+00:00",
+      "updatedAt": "2026-11-29T02:06:15.645242+00:00",
       "fundamentalScore": 31,
       "attentionScore": 66,
       "gemScore": -35,
@@ -44656,7 +44950,7 @@
       "grossMargin": 57.032000000000004,
       "roic": 2.3005013832801655,
       "roe": 3.3390000000000004,
-      "dividendYield": 2.93,
+      "dividendYield": 2.92,
       "institutionalOwnership": 100.332,
       "shortInterest": 0.0035905552790567196,
       "beta": 1.002,
@@ -44666,7 +44960,7 @@
       "debtToEquity": 0.8573515191250958,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:41.587177+00:00",
+      "updatedAt": "2026-11-29T02:06:17.633815+00:00",
       "fundamentalScore": 30,
       "attentionScore": 68,
       "gemScore": -38,
@@ -44828,8 +45122,8 @@
       "grossMargin": 38.115,
       "roic": 27.163075193744923,
       "roe": 46.567002,
-      "dividendYield": 0.17,
-      "institutionalOwnership": 83.859,
+      "dividendYield": 0.16,
+      "institutionalOwnership": 83.86,
       "shortInterest": 3.1952915254304983,
       "beta": 2.108,
       "analystCoverage": 30,
@@ -44838,7 +45132,7 @@
       "debtToEquity": 0.8189937330322482,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:43.660015+00:00",
+      "updatedAt": "2026-11-29T02:06:19.665894+00:00",
       "fundamentalScore": 72,
       "attentionScore": 44,
       "gemScore": 28,
@@ -44989,7 +45283,7 @@
       "roic": 195.77143426804463,
       "roe": 33.519,
       "dividendYield": 0.0,
-      "institutionalOwnership": 73.14399499999999,
+      "institutionalOwnership": 73.190004,
       "shortInterest": 1.3043380199230041,
       "beta": 1.637,
       "analystCoverage": 29,
@@ -44998,7 +45292,7 @@
       "debtToEquity": null,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:45.636509+00:00",
+      "updatedAt": "2026-11-29T02:06:21.591571+00:00",
       "fundamentalScore": 84,
       "attentionScore": 59,
       "gemScore": 25,
@@ -45155,8 +45449,8 @@
       "grossMargin": 9.6370004,
       "roic": 2.8358467945103323,
       "roe": 6.9460005,
-      "dividendYield": 3.89,
-      "institutionalOwnership": 30.856,
+      "dividendYield": 3.69,
+      "institutionalOwnership": 30.861,
       "shortInterest": null,
       "beta": 0.298,
       "analystCoverage": 22,
@@ -45165,7 +45459,7 @@
       "debtToEquity": 0.4759376110913615,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:47.731560+00:00",
+      "updatedAt": "2026-11-29T02:06:23.699782+00:00",
       "fundamentalScore": 25,
       "attentionScore": 37,
       "gemScore": -12,
@@ -45331,8 +45625,8 @@
       "grossMargin": 25.241000000000003,
       "roic": 13.986001715566546,
       "roe": 18.343999999999998,
-      "dividendYield": 0.73,
-      "institutionalOwnership": 85.038,
+      "dividendYield": 0.72,
+      "institutionalOwnership": 85.086,
       "shortInterest": 3.3923513977352493,
       "beta": 1.127,
       "analystCoverage": 23,
@@ -45341,7 +45635,7 @@
       "debtToEquity": 0.6194117241854378,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:49.810284+00:00",
+      "updatedAt": "2026-11-29T02:06:25.879206+00:00",
       "fundamentalScore": 43,
       "attentionScore": 49,
       "gemScore": -6,
@@ -45499,7 +45793,7 @@
       "grossMargin": 41.519,
       "roic": 7.357884256178335,
       "roe": 46.328998,
-      "dividendYield": 0.76,
+      "dividendYield": 0.75,
       "institutionalOwnership": 88.44300000000001,
       "shortInterest": 2.7323023796457058,
       "beta": 1.375,
@@ -45509,7 +45803,7 @@
       "debtToEquity": 3.9372179713556994,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:51.966049+00:00",
+      "updatedAt": "2026-11-29T02:06:27.912531+00:00",
       "fundamentalScore": 17,
       "attentionScore": 42,
       "gemScore": -25,
@@ -45671,7 +45965,7 @@
       "grossMargin": 33.833,
       "roic": 7.048602895583726,
       "roe": 5.6760002,
-      "dividendYield": 0.27,
+      "dividendYield": 0.26,
       "institutionalOwnership": 68.806,
       "shortInterest": 2.2130112957829797,
       "beta": 1.126,
@@ -45681,7 +45975,7 @@
       "debtToEquity": 0.14432791669799197,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:54.160299+00:00",
+      "updatedAt": "2026-11-29T02:06:35.713421+00:00",
       "fundamentalScore": 49,
       "attentionScore": 48,
       "gemScore": 1,
@@ -45821,12 +46115,12 @@
           "eps": null
         }
       ],
-      "marketCapLocal": 1428684032.0,
+      "marketCapLocal": 1428777472.0,
       "marketCapCurrency": "USD",
       "financialCurrency": "USD",
-      "marketCapUsd": 1428684032.0,
+      "marketCapUsd": 1428777472.0,
       "peRatio": -5.1404767,
-      "priceToSalesRatio": 523.5192,
+      "priceToSalesRatio": 523.55347,
       "return3m": -62.54036562579975,
       "return6m": -72.5335438191141,
       "price": 3.4800000190734863,
@@ -45843,8 +46137,8 @@
       "roic": null,
       "roe": -17.122999,
       "dividendYield": 0.0,
-      "institutionalOwnership": 65.042996,
-      "shortInterest": 23.03715918613147,
+      "institutionalOwnership": 65.044,
+      "shortInterest": 23.03565335056649,
       "beta": 2.429,
       "analystCoverage": 16,
       "freeCashFlow": -460118000.0,
@@ -45852,11 +46146,11 @@
       "debtToEquity": null,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:56.175814+00:00",
+      "updatedAt": "2026-11-29T02:06:37.769620+00:00",
       "fundamentalScore": 42,
       "attentionScore": 46,
       "gemScore": -4,
-      "valuationToThemeMedian": 214.17776143149774,
+      "valuationToThemeMedian": 214.19178168497507,
       "fundamentalComponents": [
         {
           "id": "revenue-cagr",
@@ -45905,7 +46199,7 @@
         {
           "id": "valuation",
           "label": "相対バリュエーション",
-          "value": 214.17776143149774,
+          "value": 214.19178168497507,
           "score": 100.0,
           "detail": "テーマ内PERまたはPSR中央値との比較"
         },
@@ -45926,8 +46220,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 1428684032.0,
-          "score": 28.873404769251376,
+          "value": 1428777472.0,
+          "score": 28.874114848395866,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -45992,7 +46286,7 @@
       "marketCapLocal": 695406231552.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 4365908198.34787,
+      "marketCapUsd": 4359503612.003082,
       "peRatio": 2.0470843,
       "priceToSalesRatio": 0.107821435,
       "return3m": -19.04850860140217,
@@ -46020,7 +46314,7 @@
       "debtToEquity": 1.8725512177680015,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:19:58.294097+00:00",
+      "updatedAt": "2026-11-29T02:06:39.911414+00:00",
       "fundamentalScore": 22,
       "attentionScore": 12,
       "gemScore": 10,
@@ -46094,8 +46388,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 4365908198.34787,
-          "score": 41.00186498972135,
+          "value": 4359503612.003082,
+          "score": 40.98592604570126,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -46179,7 +46473,7 @@
       "roic": -53.4940982845183,
       "roe": -6.79,
       "dividendYield": 0.0,
-      "institutionalOwnership": 49.437,
+      "institutionalOwnership": 49.437999999999995,
       "shortInterest": 20.722035095848657,
       "beta": 1.313,
       "analystCoverage": 21,
@@ -46188,7 +46482,7 @@
       "debtToEquity": 0.0009822450735328984,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:00.584803+00:00",
+      "updatedAt": "2026-11-29T02:06:42.025249+00:00",
       "fundamentalScore": 33,
       "attentionScore": 52,
       "gemScore": -19,
@@ -46332,7 +46626,7 @@
       "marketCapLocal": 22917366677504.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 143880101330.92578,
+      "marketCapUsd": 143669035845.71484,
       "peRatio": 29.012518,
       "priceToSalesRatio": 2.0079346,
       "return3m": -1.2885478527078102,
@@ -46350,8 +46644,8 @@
       "grossMargin": 30.181,
       "roic": 13.597281365595812,
       "roe": 12.3430006,
-      "dividendYield": 1.18,
-      "institutionalOwnership": 52.088,
+      "dividendYield": 1.14,
+      "institutionalOwnership": 52.089,
       "shortInterest": null,
       "beta": 0.582,
       "analystCoverage": 16,
@@ -46360,7 +46654,7 @@
       "debtToEquity": 0.15362063245837743,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:02.866287+00:00",
+      "updatedAt": "2026-11-29T02:06:44.225412+00:00",
       "fundamentalScore": 47,
       "attentionScore": 62,
       "gemScore": -15,
@@ -46434,8 +46728,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 143880101330.92578,
-          "score": 78.95001837521563,
+          "value": 143669035845.71484,
+          "score": 78.93407943119554,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -46493,7 +46787,7 @@
       "marketCapLocal": 2536620949504.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 15925445728.066284,
+      "marketCapUsd": 15902083832.302368,
       "peRatio": 4.1341033,
       "priceToSalesRatio": 1.484212,
       "return3m": -9.857337922598264,
@@ -46511,7 +46805,7 @@
       "grossMargin": 24.273,
       "roic": 15.000561979132296,
       "roe": 29.496,
-      "dividendYield": 0.97,
+      "dividendYield": 0.9,
       "institutionalOwnership": 60.833999999999996,
       "shortInterest": null,
       "beta": 0.961,
@@ -46521,7 +46815,7 @@
       "debtToEquity": 0.751089701230983,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:05.295028+00:00",
+      "updatedAt": "2026-11-29T02:06:46.436810+00:00",
       "fundamentalScore": 35,
       "attentionScore": 25,
       "gemScore": 10,
@@ -46595,8 +46889,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 15925445728.066284,
-          "score": 55.05228990984817,
+          "value": 15902083832.302368,
+          "score": 55.036350965828085,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -46673,7 +46967,7 @@
       "roic": 21.521764694984416,
       "roe": 17.932000000000002,
       "dividendYield": 0.0,
-      "institutionalOwnership": 88.682,
+      "institutionalOwnership": 88.685,
       "shortInterest": 2.0205394289014635,
       "beta": 1.439,
       "analystCoverage": 31,
@@ -46682,7 +46976,7 @@
       "debtToEquity": null,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:07.261743+00:00",
+      "updatedAt": "2026-11-29T02:06:48.442112+00:00",
       "fundamentalScore": 66,
       "attentionScore": 64,
       "gemScore": 2,
@@ -46833,7 +47127,7 @@
       "roic": null,
       "roe": 15.515,
       "dividendYield": 0.0,
-      "institutionalOwnership": 81.633,
+      "institutionalOwnership": 81.635004,
       "shortInterest": 13.258629429967463,
       "beta": 2.062,
       "analystCoverage": 16,
@@ -46842,7 +47136,7 @@
       "debtToEquity": null,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:09.301209+00:00",
+      "updatedAt": "2026-11-29T02:06:50.518643+00:00",
       "fundamentalScore": 49,
       "attentionScore": 51,
       "gemScore": -2,
@@ -46976,12 +47270,12 @@
           "eps": 1496.6
         }
       ],
-      "marketCapLocal": 18001415897088.0,
+      "marketCapLocal": 18052089380864.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 113016716964.9375,
+      "marketCapUsd": 113168598855.43652,
       "peRatio": 7.949598,
-      "priceToSalesRatio": 13.242294,
+      "priceToSalesRatio": 13.279572,
       "return3m": -7.856371089339971,
       "return6m": -5.47274200236149,
       "price": 14845.0,
@@ -46997,7 +47291,7 @@
       "grossMargin": 84.584,
       "roic": 21.095369765695665,
       "roe": 15.583,
-      "dividendYield": 0.91,
+      "dividendYield": 0.88,
       "institutionalOwnership": 41.993,
       "shortInterest": null,
       "beta": 1.021,
@@ -47007,7 +47301,7 @@
       "debtToEquity": null,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:11.407557+00:00",
+      "updatedAt": "2026-11-29T02:06:52.628239+00:00",
       "fundamentalScore": 53,
       "attentionScore": 35,
       "gemScore": 18,
@@ -47081,8 +47375,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 113016716964.9375,
-          "score": 76.32856718192158,
+          "value": 113168598855.43652,
+          "score": 76.34314847262553,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -47151,7 +47445,7 @@
       "marketCapLocal": 4938112434176.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 31002519940.922363,
+      "marketCapUsd": 30957040671.353027,
       "peRatio": 30.841661,
       "priceToSalesRatio": 5.344445,
       "return3m": -10.691126811606336,
@@ -47169,8 +47463,8 @@
       "grossMargin": 39.671,
       "roic": 12.316773721858636,
       "roe": 10.9680004,
-      "dividendYield": 2.52,
-      "institutionalOwnership": 53.971000000000004,
+      "dividendYield": 2.4,
+      "institutionalOwnership": 53.473000000000006,
       "shortInterest": null,
       "beta": 0.96,
       "analystCoverage": 19,
@@ -47179,7 +47473,7 @@
       "debtToEquity": null,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:13.628964+00:00",
+      "updatedAt": "2026-11-29T02:06:54.751099+00:00",
       "fundamentalScore": 44,
       "attentionScore": 39,
       "gemScore": 5,
@@ -47253,8 +47547,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 31002519940.922363,
-          "score": 62.28492488775911,
+          "value": 30957040671.353027,
+          "score": 62.26898594373902,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -47342,7 +47636,7 @@
       "roic": 6.708075386056699,
       "roe": 3.8440000000000003,
       "dividendYield": 0.0,
-      "institutionalOwnership": 44.779,
+      "institutionalOwnership": 44.783001999999996,
       "shortInterest": 1.6102319663770275,
       "beta": 1.743,
       "analystCoverage": 41,
@@ -47351,7 +47645,7 @@
       "debtToEquity": 0.17920060386914546,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:15.856222+00:00",
+      "updatedAt": "2026-11-29T02:06:56.892674+00:00",
       "fundamentalScore": 24,
       "attentionScore": 80,
       "gemScore": -56,
@@ -47519,7 +47813,7 @@
       "debtToEquity": null,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:17.834564+00:00",
+      "updatedAt": "2026-11-29T02:06:59.028031+00:00",
       "fundamentalScore": 26,
       "attentionScore": 38,
       "gemScore": -12,
@@ -47659,7 +47953,7 @@
       "marketCapLocal": 39714786639872.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 249337875790.50195,
+      "marketCapUsd": 248972108604.8496,
       "peRatio": 10.437357,
       "priceToSalesRatio": 0.7491001,
       "return3m": 10.131821798114892,
@@ -47678,7 +47972,7 @@
       "roic": 4.381784680940909,
       "roe": 11.583999500000001,
       "dividendYield": 2.96,
-      "institutionalOwnership": 26.253,
+      "institutionalOwnership": 26.268,
       "shortInterest": null,
       "beta": 0.375,
       "analystCoverage": 19,
@@ -47687,7 +47981,7 @@
       "debtToEquity": 1.0823323986204614,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:20.013093+00:00",
+      "updatedAt": "2026-11-29T02:07:01.213517+00:00",
       "fundamentalScore": 22,
       "attentionScore": 59,
       "gemScore": -37,
@@ -47761,8 +48055,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 249337875790.50195,
-          "score": 84.91970638070345,
+          "value": 248972108604.8496,
+          "score": 84.90376743668337,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ]
@@ -47842,7 +48136,7 @@
       "roic": -1599.018645731109,
       "roe": 2.327,
       "dividendYield": 0.0,
-      "institutionalOwnership": 77.872,
+      "institutionalOwnership": 77.873003,
       "shortInterest": 2.19577259760612,
       "beta": 1.15,
       "analystCoverage": 48,
@@ -47851,7 +48145,7 @@
       "debtToEquity": 0.18518626408243177,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:22.083440+00:00",
+      "updatedAt": "2026-11-29T02:07:03.311245+00:00",
       "fundamentalScore": 42,
       "attentionScore": 79,
       "gemScore": -37,
@@ -48014,7 +48308,7 @@
       "roic": 1.4786561786365522,
       "roe": 2.4379999999999997,
       "dividendYield": 0.0,
-      "institutionalOwnership": 84.196997,
+      "institutionalOwnership": 84.198,
       "shortInterest": 2.4391867235079174,
       "beta": 0.97,
       "analystCoverage": 51,
@@ -48023,7 +48317,7 @@
       "debtToEquity": 0.09093554488578495,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:24.111430+00:00",
+      "updatedAt": "2026-11-29T02:07:05.428887+00:00",
       "fundamentalScore": 39,
       "attentionScore": 71,
       "gemScore": -32,
@@ -48190,7 +48484,7 @@
       "debtToEquity": 0.714256189043364,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:26.149268+00:00",
+      "updatedAt": "2026-11-29T02:07:07.409559+00:00",
       "fundamentalScore": 43,
       "attentionScore": 74,
       "gemScore": -31,
@@ -48330,7 +48624,7 @@
       "marketCapLocal": 985513197568.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 6187261421.629089,
+      "marketCapUsd": 6178184993.950745,
       "peRatio": 25.450829,
       "priceToSalesRatio": 3.3166182,
       "return3m": 35.83184257602862,
@@ -48349,7 +48643,7 @@
       "roic": null,
       "roe": 24.159001,
       "dividendYield": 2.44,
-      "institutionalOwnership": 60.805,
+      "institutionalOwnership": 60.803,
       "shortInterest": null,
       "beta": 0.426,
       "analystCoverage": 9,
@@ -48358,7 +48652,7 @@
       "debtToEquity": null,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:28.293106+00:00",
+      "updatedAt": "2026-11-29T02:07:09.674776+00:00",
       "fundamentalScore": 30,
       "attentionScore": 42,
       "gemScore": -12,
@@ -48432,8 +48726,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 6187261421.629089,
-          "score": 44.78746165099475,
+          "value": 6178184993.950745,
+          "score": 44.77152270697466,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -48516,8 +48810,8 @@
       "grossMargin": 11.732,
       "roic": 26.95287502970718,
       "roe": 80.19,
-      "dividendYield": 2.4,
-      "institutionalOwnership": 76.388,
+      "dividendYield": 2.38,
+      "institutionalOwnership": 76.389,
       "shortInterest": 1.2255022236782775,
       "beta": 0.081,
       "analystCoverage": 22,
@@ -48526,7 +48820,7 @@
       "debtToEquity": 3.228686207409612,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:30.601545+00:00",
+      "updatedAt": "2026-11-29T02:07:11.787732+00:00",
       "fundamentalScore": 40,
       "attentionScore": 59,
       "gemScore": -19,
@@ -48670,7 +48964,7 @@
       "peRatio": 24.52905,
       "priceToSalesRatio": 2.7903461,
       "return3m": -5.893982513866937,
-      "return6m": 11.262220694731905,
+      "return6m": 11.262211177761081,
       "price": 198.47999572753906,
       "revenueCagrYears": 3,
       "revenueCagr5y": 9.723101071987417,
@@ -48684,7 +48978,7 @@
       "grossMargin": 21.096,
       "roic": 7.735586028348168,
       "roe": 12.85,
-      "dividendYield": 1.49,
+      "dividendYield": 1.47,
       "institutionalOwnership": 82.792,
       "shortInterest": 1.1443923945288177,
       "beta": 0.282,
@@ -48694,7 +48988,7 @@
       "debtToEquity": 0.6055023373438577,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:32.781475+00:00",
+      "updatedAt": "2026-11-29T02:07:14.053801+00:00",
       "fundamentalScore": 34,
       "attentionScore": 62,
       "gemScore": -28,
@@ -48754,8 +49048,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": 2.684119090432484,
-          "score": 32.405884414903554,
+          "value": 2.684114331947072,
+          "score": 32.40587761706725,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -48845,7 +49139,7 @@
       "grossMargin": 20.025000000000002,
       "roic": 12.057903936979443,
       "roe": 26.073998,
-      "dividendYield": 1.78,
+      "dividendYield": 1.76,
       "institutionalOwnership": 83.91000600000001,
       "shortInterest": 1.5450842187592706,
       "beta": -0.136,
@@ -48855,7 +49149,7 @@
       "debtToEquity": 1.0206908960057575,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:34.958453+00:00",
+      "updatedAt": "2026-11-29T02:07:15.973404+00:00",
       "fundamentalScore": 32,
       "attentionScore": 56,
       "gemScore": -24,
@@ -48995,7 +49289,7 @@
       "marketCapLocal": 33958463012864.0,
       "marketCapCurrency": "KRW",
       "financialCurrency": "KRW",
-      "marketCapUsd": 25275551591.379883,
+      "marketCapUsd": 25458027338.891113,
       "peRatio": 12.57598,
       "priceToSalesRatio": 1.1503923,
       "return3m": -39.0064397424103,
@@ -49013,8 +49307,8 @@
       "grossMargin": 20.47,
       "roic": 21.22424244450936,
       "roe": 14.987998999999999,
-      "dividendYield": 1.12,
-      "institutionalOwnership": 37.824999999999996,
+      "dividendYield": 1.06,
+      "institutionalOwnership": 37.81,
       "shortInterest": null,
       "beta": 0.986,
       "analystCoverage": 21,
@@ -49023,7 +49317,7 @@
       "debtToEquity": 1.3242641018885646,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:37.193338+00:00",
+      "updatedAt": "2026-11-29T02:07:18.054397+00:00",
       "fundamentalScore": 76,
       "attentionScore": 36,
       "gemScore": 40,
@@ -49097,8 +49391,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 25275551591.379883,
-          "score": 60.06751605066957,
+          "value": 25458027338.891113,
+          "score": 60.14561871327725,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ]
@@ -49174,7 +49468,7 @@
       "roic": -73.96535129932627,
       "roe": -34.502,
       "dividendYield": 0.0,
-      "institutionalOwnership": 78.283,
+      "institutionalOwnership": 78.28399499999999,
       "shortInterest": 8.120533296624082,
       "beta": 1.166,
       "analystCoverage": 19,
@@ -49183,7 +49477,7 @@
       "debtToEquity": 0.1508670520231214,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:39.284781+00:00",
+      "updatedAt": "2026-11-29T02:07:20.073422+00:00",
       "fundamentalScore": 27,
       "attentionScore": 82,
       "gemScore": -55,
@@ -49335,7 +49629,7 @@
       "roic": -372.10389508351284,
       "roe": -25.596002000000002,
       "dividendYield": 0.0,
-      "institutionalOwnership": 78.759,
+      "institutionalOwnership": 78.749,
       "shortInterest": 17.947231019599805,
       "beta": 1.897,
       "analystCoverage": 19,
@@ -49344,7 +49638,7 @@
       "debtToEquity": 0.10757862497547889,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:41.431465+00:00",
+      "updatedAt": "2026-11-29T02:07:22.228692+00:00",
       "fundamentalScore": 32,
       "attentionScore": 51,
       "gemScore": -19,
@@ -49484,7 +49778,7 @@
       "marketCapLocal": 5232973578240.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 32853720904.954834,
+      "marketCapUsd": 32805526008.790283,
       "peRatio": 20.005573,
       "priceToSalesRatio": 2.260537,
       "return3m": 2.297221924142718,
@@ -49503,7 +49797,7 @@
       "roic": 16.02667352802441,
       "roe": 17.593001,
       "dividendYield": 3.48,
-      "institutionalOwnership": 60.547,
+      "institutionalOwnership": 60.548,
       "shortInterest": null,
       "beta": -0.106,
       "analystCoverage": 16,
@@ -49512,7 +49806,7 @@
       "debtToEquity": 0.18055810102158482,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:43.668975+00:00",
+      "updatedAt": "2026-11-29T02:07:24.289260+00:00",
       "fundamentalScore": 46,
       "attentionScore": 46,
       "gemScore": 0,
@@ -49586,8 +49880,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 32853720904.954834,
-          "score": 62.91461408634207,
+          "value": 32805526008.790283,
+          "score": 62.89867514232198,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ]
@@ -49651,7 +49945,7 @@
       "marketCapLocal": 12129549680640.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 76151892218.14453,
+      "marketCapUsd": 76040180897.8711,
       "peRatio": 31.244967,
       "priceToSalesRatio": 8.575908,
       "return3m": 5.4959209961356805,
@@ -49670,7 +49964,7 @@
       "roic": 41.562420871163624,
       "roe": 25.320998,
       "dividendYield": 1.79,
-      "institutionalOwnership": 19.784,
+      "institutionalOwnership": 19.777,
       "shortInterest": null,
       "beta": 0.496,
       "analystCoverage": 15,
@@ -49679,7 +49973,7 @@
       "debtToEquity": null,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:45.866792+00:00",
+      "updatedAt": "2026-11-29T02:07:26.722141+00:00",
       "fundamentalScore": 62,
       "attentionScore": 51,
       "gemScore": 11,
@@ -49753,8 +50047,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 76151892218.14453,
-          "score": 72.04201747830477,
+          "value": 76040180897.8711,
+          "score": 72.0260785342847,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -49851,7 +50145,7 @@
       "debtToEquity": 1.6017712455247786,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:48.004009+00:00",
+      "updatedAt": "2026-11-29T02:07:28.785047+00:00",
       "fundamentalScore": 93,
       "attentionScore": 88,
       "gemScore": 5,
@@ -50001,7 +50295,7 @@
       "grossMargin": 83.333,
       "roic": 33.61008676372631,
       "roe": 58.384,
-      "dividendYield": 4.39,
+      "dividendYield": 4.37,
       "institutionalOwnership": 10.226,
       "shortInterest": 1.2103800620824472,
       "beta": 0.368,
@@ -50011,7 +50305,7 @@
       "debtToEquity": 0.6748777358062737,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:50.060630+00:00",
+      "updatedAt": "2026-11-29T02:07:30.936489+00:00",
       "fundamentalScore": 62,
       "attentionScore": 43,
       "gemScore": 19,
@@ -50146,9 +50440,9 @@
       "marketCapUsd": 180915173995.89844,
       "peRatio": 12.419276,
       "priceToSalesRatio": 3.7056565,
-      "return3m": -5.181256570698762,
-      "return6m": 1.127449201559902,
-      "price": 277.25,
+      "return3m": -4.5253446985960775,
+      "return6m": 4.552259010577122,
+      "price": 280.6000061035156,
       "revenueCagrYears": 3,
       "revenueCagr5y": 20.42851902310494,
       "revenueGrowthYoY": 6.425897804086047,
@@ -50161,8 +50455,8 @@
       "grossMargin": 83.333,
       "roic": 33.61008676372631,
       "roe": 58.384,
-      "dividendYield": 4.22,
-      "institutionalOwnership": 33.126998,
+      "dividendYield": 4.17,
+      "institutionalOwnership": 33.128,
       "shortInterest": null,
       "beta": 0.368,
       "analystCoverage": 24,
@@ -50171,10 +50465,10 @@
       "debtToEquity": 0.6748777358062737,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:52.169015+00:00",
+      "updatedAt": "2026-11-29T02:07:33.193955+00:00",
       "fundamentalScore": 62,
-      "attentionScore": 55,
-      "gemScore": 7,
+      "attentionScore": 56,
+      "gemScore": 6,
       "valuationToThemeMedian": 1.0,
       "fundamentalComponents": [
         {
@@ -50231,8 +50525,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -2.0269036845694304,
-          "score": 25.675851879186528,
+          "value": 0.013457155990522107,
+          "score": 28.59065307998646,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -50325,8 +50619,8 @@
       "grossMargin": 26.166,
       "roic": 0.6001151443340024,
       "roe": 7.047000000000001,
-      "dividendYield": 2.01,
-      "institutionalOwnership": 102.977,
+      "dividendYield": 1.98,
+      "institutionalOwnership": 102.975,
       "shortInterest": 0.1675546589335946,
       "beta": 1.358,
       "analystCoverage": 21,
@@ -50335,7 +50629,7 @@
       "debtToEquity": 0.3458014038065258,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:54.262847+00:00",
+      "updatedAt": "2026-11-29T02:07:35.505240+00:00",
       "fundamentalScore": 30,
       "attentionScore": 36,
       "gemScore": -6,
@@ -50475,7 +50769,7 @@
       "marketCapLocal": 6761285681152.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 42448789279.3728,
+      "marketCapUsd": 42386518859.60669,
       "peRatio": 17.148355,
       "priceToSalesRatio": 0.8125797,
       "return3m": -33.00138234451731,
@@ -50493,8 +50787,8 @@
       "grossMargin": 32.289,
       "roic": 2.8520301936723214,
       "roe": 6.515,
-      "dividendYield": 1.7,
-      "institutionalOwnership": 47.272,
+      "dividendYield": 1.62,
+      "institutionalOwnership": 47.276002,
       "shortInterest": null,
       "beta": 0.896,
       "analystCoverage": 17,
@@ -50503,7 +50797,7 @@
       "debtToEquity": 0.30764024598984663,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:56.308129+00:00",
+      "updatedAt": "2026-11-29T02:07:38.005329+00:00",
       "fundamentalScore": 22,
       "attentionScore": 43,
       "gemScore": -21,
@@ -50577,8 +50871,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 42448789279.3728,
-          "score": 65.69663269619187,
+          "value": 42386518859.60669,
+          "score": 65.68069375217178,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -50643,7 +50937,7 @@
       "marketCapLocal": 74060998377472.0,
       "marketCapCurrency": "KRW",
       "financialCurrency": "KRW",
-      "marketCapUsd": 55124184645.51172,
+      "marketCapUsd": 55522151303.63867,
       "peRatio": 44.915405,
       "priceToSalesRatio": 2.590799,
       "return3m": -9.82905982905983,
@@ -50671,7 +50965,7 @@
       "debtToEquity": 1.1136029993546057,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:20:58.411664+00:00",
+      "updatedAt": "2026-11-29T02:07:40.065894+00:00",
       "fundamentalScore": 21,
       "attentionScore": 66,
       "gemScore": -45,
@@ -50745,8 +51039,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 55124184645.51172,
-          "score": 68.53355446934687,
+          "value": 55522151303.63867,
+          "score": 68.61165713195454,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -50822,8 +51116,8 @@
       "grossMargin": 23.159,
       "roic": 108.8347658483304,
       "roe": 24.405001000000002,
-      "dividendYield": 0.69,
-      "institutionalOwnership": 24.715,
+      "dividendYield": 0.65,
+      "institutionalOwnership": 24.693,
       "shortInterest": null,
       "beta": 0.576,
       "analystCoverage": 22,
@@ -50832,7 +51126,7 @@
       "debtToEquity": 0.3549502764764406,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:00.563052+00:00",
+      "updatedAt": "2026-11-29T02:07:42.177046+00:00",
       "fundamentalScore": 60,
       "attentionScore": 41,
       "gemScore": 19,
@@ -50991,7 +51285,7 @@
       "roic": -9.154208925340942,
       "roe": -1.6680000000000001,
       "dividendYield": 0.0,
-      "institutionalOwnership": 79.346,
+      "institutionalOwnership": 79.377997,
       "shortInterest": 20.447370760522908,
       "beta": 2.108,
       "analystCoverage": 16,
@@ -51000,7 +51294,7 @@
       "debtToEquity": 0.5089912505679071,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:02.576748+00:00",
+      "updatedAt": "2026-11-29T02:07:44.242003+00:00",
       "fundamentalScore": 32,
       "attentionScore": 50,
       "gemScore": -18,
@@ -51162,7 +51456,7 @@
       "grossMargin": 38.854998,
       "roic": 16.567010975752915,
       "roe": 15.719,
-      "dividendYield": 1.24,
+      "dividendYield": 1.18,
       "institutionalOwnership": 89.015996,
       "shortInterest": 2.110922179266982,
       "beta": 1.373,
@@ -51172,7 +51466,7 @@
       "debtToEquity": 0.5551616487644849,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:04.637709+00:00",
+      "updatedAt": "2026-11-29T02:07:46.360352+00:00",
       "fundamentalScore": 45,
       "attentionScore": 42,
       "gemScore": 3,
@@ -51305,7 +51599,7 @@
       "marketCapLocal": 1648511549440.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 10349706059.878845,
+      "marketCapUsd": 10334523517.532043,
       "peRatio": 15.099722,
       "priceToSalesRatio": 0.81842405,
       "return3m": -45.904694123058356,
@@ -51323,8 +51617,8 @@
       "grossMargin": 15.761,
       "roic": 5.425107533942468,
       "roe": 10.702,
-      "dividendYield": 3.62,
-      "institutionalOwnership": 43.842,
+      "dividendYield": 3.39,
+      "institutionalOwnership": 43.842998,
       "shortInterest": null,
       "beta": 1.354,
       "analystCoverage": 8,
@@ -51333,7 +51627,7 @@
       "debtToEquity": 0.319936766056096,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:06.769280+00:00",
+      "updatedAt": "2026-11-29T02:07:48.556715+00:00",
       "fundamentalScore": 37,
       "attentionScore": 32,
       "gemScore": 5,
@@ -51407,8 +51701,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 10349706059.878845,
-          "score": 50.37320039123553,
+          "value": 10334523517.532043,
+          "score": 50.35726144721544,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -51484,8 +51778,8 @@
       "grossMargin": 37.61,
       "roic": 21.801862727589505,
       "roe": 36.134,
-      "dividendYield": 3.97,
-      "institutionalOwnership": 44.929,
+      "dividendYield": 3.72,
+      "institutionalOwnership": 44.97,
       "shortInterest": null,
       "beta": 0.996,
       "analystCoverage": 14,
@@ -51494,7 +51788,7 @@
       "debtToEquity": 0.88655289435812,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:08.803796+00:00",
+      "updatedAt": "2026-11-29T02:07:50.597666+00:00",
       "fundamentalScore": 57,
       "attentionScore": 31,
       "gemScore": 26,
@@ -51657,7 +51951,7 @@
       "roic": 11.257628306763747,
       "roe": -4.6830002,
       "dividendYield": 0.0,
-      "institutionalOwnership": 66.508,
+      "institutionalOwnership": 66.559,
       "shortInterest": 10.964895125353749,
       "beta": 3.353,
       "analystCoverage": 36,
@@ -51666,7 +51960,7 @@
       "debtToEquity": 0.5294009527982653,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:11.010487+00:00",
+      "updatedAt": "2026-11-29T02:07:52.662894+00:00",
       "fundamentalScore": 57,
       "attentionScore": 62,
       "gemScore": -5,
@@ -51824,7 +52118,7 @@
       "roic": -0.04999864108359136,
       "roe": -21.587,
       "dividendYield": 0.0,
-      "institutionalOwnership": 58.367999999999995,
+      "institutionalOwnership": 58.372,
       "shortInterest": 6.753923307874132,
       "beta": 3.611,
       "analystCoverage": 15,
@@ -51833,7 +52127,7 @@
       "debtToEquity": 0.16135992238069524,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:12.934220+00:00",
+      "updatedAt": "2026-11-29T02:07:54.655959+00:00",
       "fundamentalScore": 28,
       "attentionScore": 33,
       "gemScore": -5,
@@ -51992,7 +52286,7 @@
       "roic": -11.998488558641322,
       "roe": -77.40899999999999,
       "dividendYield": 0.0,
-      "institutionalOwnership": 75.81,
+      "institutionalOwnership": 75.91799999999999,
       "shortInterest": 27.321485184642135,
       "beta": 5.253,
       "analystCoverage": 13,
@@ -52001,7 +52295,7 @@
       "debtToEquity": 1.0500135379581303,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:15.149386+00:00",
+      "updatedAt": "2026-11-29T02:07:56.704321+00:00",
       "fundamentalScore": 34,
       "attentionScore": 26,
       "gemScore": 8,
@@ -52141,7 +52435,7 @@
       "marketCapLocal": 1758491967488.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 11040186511.487488,
+      "marketCapUsd": 11023991066.104065,
       "peRatio": 6.684853,
       "priceToSalesRatio": 0.8571474,
       "return3m": -13.960890274712096,
@@ -52159,8 +52453,8 @@
       "grossMargin": 78.99000000000001,
       "roic": 16.551876105368603,
       "roe": 23.65,
-      "dividendYield": 3.94,
-      "institutionalOwnership": 45.485002,
+      "dividendYield": 3.86,
+      "institutionalOwnership": 45.490003,
       "shortInterest": null,
       "beta": 0.51,
       "analystCoverage": 7,
@@ -52169,7 +52463,7 @@
       "debtToEquity": 3.9054866396797223,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:17.340176+00:00",
+      "updatedAt": "2026-11-29T02:07:58.936529+00:00",
       "fundamentalScore": 68,
       "attentionScore": 34,
       "gemScore": 34,
@@ -52243,8 +52537,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 11040186511.487488,
-          "score": 51.07441025925345,
+          "value": 11023991066.104065,
+          "score": 51.05847131523337,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ]
@@ -52336,7 +52630,7 @@
       "debtToEquity": 0.018308811404071312,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:19.333428+00:00",
+      "updatedAt": "2026-11-29T02:08:01.008625+00:00",
       "fundamentalScore": 79,
       "attentionScore": 29,
       "gemScore": 50,
@@ -52486,8 +52780,8 @@
       "grossMargin": 51.054,
       "roic": 67.8530896929547,
       "roe": 70.12,
-      "dividendYield": 0.71,
-      "institutionalOwnership": 89.113,
+      "dividendYield": 0.69,
+      "institutionalOwnership": 89.18199999999999,
       "shortInterest": 2.3527964546086966,
       "beta": 2.01,
       "analystCoverage": 30,
@@ -52496,7 +52790,7 @@
       "debtToEquity": 0.29946168370403436,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:21.491095+00:00",
+      "updatedAt": "2026-11-29T02:08:03.202355+00:00",
       "fundamentalScore": 69,
       "attentionScore": 49,
       "gemScore": 20,
@@ -52636,7 +52930,7 @@
       "marketCapCurrency": "USD",
       "financialCurrency": "USD",
       "marketCapUsd": 255570132992.0,
-      "peRatio": 13.121397,
+      "peRatio": 12.998955,
       "priceToSalesRatio": 7.419443,
       "return3m": -30.13944693644141,
       "return6m": -28.260652020952232,
@@ -52653,8 +52947,8 @@
       "grossMargin": 49.988,
       "roic": null,
       "roe": 43.37,
-      "dividendYield": 0.68,
-      "institutionalOwnership": 85.060996,
+      "dividendYield": 0.66,
+      "institutionalOwnership": 85.059,
       "shortInterest": 2.112184728901653,
       "beta": 1.673,
       "analystCoverage": 35,
@@ -52663,11 +52957,11 @@
       "debtToEquity": 0.3453343130051433,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:23.843197+00:00",
+      "updatedAt": "2026-11-29T02:08:05.354756+00:00",
       "fundamentalScore": 34,
       "attentionScore": 47,
       "gemScore": -13,
-      "valuationToThemeMedian": 0.6769680220837302,
+      "valuationToThemeMedian": 0.6706509112943855,
       "fundamentalComponents": [
         {
           "id": "revenue-cagr",
@@ -52716,8 +53010,8 @@
         {
           "id": "valuation",
           "label": "相対バリュエーション",
-          "value": 0.6769680220837302,
-          "score": 33.84840110418651,
+          "value": 0.6706509112943855,
+          "score": 33.53254556471927,
           "detail": "テーマ内PERまたはPSR中央値との比較"
         },
         {
@@ -52807,7 +53101,7 @@
       "peRatio": 20.912222,
       "priceToSalesRatio": 12.945254,
       "return3m": -21.730907980867986,
-      "return6m": -17.576949296292614,
+      "return6m": -17.57695555122824,
       "price": 1325.8199462890625,
       "revenueCagrYears": 3,
       "revenueCagr5y": 15.551134263329015,
@@ -52821,8 +53115,8 @@
       "grossMargin": 54.337,
       "roic": 87.12955098861913,
       "roe": 65.636003,
-      "dividendYield": 0.71,
-      "institutionalOwnership": 19.944,
+      "dividendYield": 0.7,
+      "institutionalOwnership": 19.947,
       "shortInterest": 0.39664624468688836,
       "beta": 1.333,
       "analystCoverage": 16,
@@ -52831,7 +53125,7 @@
       "debtToEquity": 0.22388615249691518,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:26.107446+00:00",
+      "updatedAt": "2026-11-29T02:08:07.390316+00:00",
       "fundamentalScore": 69,
       "attentionScore": 46,
       "gemScore": 23,
@@ -52891,8 +53185,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -19.6539286385803,
-          "score": 0.4943876591709996,
+          "value": -19.653931766048114,
+          "score": 0.4943831913598373,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -52966,9 +53260,9 @@
       "marketCapUsd": 12177611043.640137,
       "peRatio": 21.47045,
       "priceToSalesRatio": 12.547979,
-      "return3m": -29.23273345088715,
-      "return6m": -52.02842960073928,
-      "price": 138.35000610351562,
+      "return3m": -25.773196707941366,
+      "return6m": -50.49365625005044,
+      "price": 140.39999389648438,
       "revenueCagrYears": 3,
       "revenueCagr5y": -6.475911990843208,
       "revenueGrowthYoY": -2.6572374410056088,
@@ -52981,8 +53275,8 @@
       "grossMargin": 64.72099999999999,
       "roic": 26.207477369589444,
       "roe": 56.796,
-      "dividendYield": 1.14,
-      "institutionalOwnership": 61.224000000000004,
+      "dividendYield": 1.13,
+      "institutionalOwnership": 61.229,
       "shortInterest": null,
       "beta": 1.361,
       "analystCoverage": 21,
@@ -52991,7 +53285,7 @@
       "debtToEquity": 1.2517813528915915,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:28.214065+00:00",
+      "updatedAt": "2026-11-29T02:08:09.430457+00:00",
       "fundamentalScore": 56,
       "attentionScore": 41,
       "gemScore": 15,
@@ -53051,7 +53345,7 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -40.63058152581321,
+          "value": -38.1334264789959,
           "score": 0.0,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
@@ -53142,8 +53436,8 @@
       "grossMargin": 61.465,
       "roic": 64.1921402337065,
       "roe": 91.38199999999999,
-      "dividendYield": 0.69,
-      "institutionalOwnership": 92.127997,
+      "dividendYield": 0.65,
+      "institutionalOwnership": 92.12599999999999,
       "shortInterest": 1.7911344466350634,
       "beta": 1.497,
       "analystCoverage": 26,
@@ -53152,7 +53446,7 @@
       "debtToEquity": 0.9688011628676089,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:30.336475+00:00",
+      "updatedAt": "2026-11-29T02:08:11.703000+00:00",
       "fundamentalScore": 58,
       "attentionScore": 49,
       "gemScore": 9,
@@ -53292,7 +53586,7 @@
       "marketCapLocal": 3014142197760.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 18923425668.500977,
+      "marketCapUsd": 18895665874.174805,
       "peRatio": 30.76444,
       "priceToSalesRatio": 13.910377,
       "return3m": -3.476012640045964,
@@ -53310,8 +53604,8 @@
       "grossMargin": 58.938,
       "roic": 48.66131973486686,
       "roe": 31.055,
-      "dividendYield": 1.38,
-      "institutionalOwnership": 59.607,
+      "dividendYield": 1.26,
+      "institutionalOwnership": 59.623003,
       "shortInterest": null,
       "beta": 1.741,
       "analystCoverage": 16,
@@ -53320,7 +53614,7 @@
       "debtToEquity": null,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:32.705990+00:00",
+      "updatedAt": "2026-11-29T02:08:13.774488+00:00",
       "fundamentalScore": 52,
       "attentionScore": 49,
       "gemScore": 3,
@@ -53394,8 +53688,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 18923425668.500977,
-          "score": 56.92499396530268,
+          "value": 18895665874.174805,
+          "score": 56.9090550212826,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ]
@@ -53462,7 +53756,7 @@
       "marketCapUsd": 34809577472.0,
       "peRatio": 18.335014,
       "priceToSalesRatio": 6.960842,
-      "return3m": -37.12501753471012,
+      "return3m": -37.12501212369326,
       "return6m": -40.37365941896512,
       "price": 222.9600067138672,
       "revenueCagrYears": 3,
@@ -53477,8 +53771,8 @@
       "grossMargin": 59.321999999999996,
       "roic": 21.944759488690295,
       "roe": 42.723998,
-      "dividendYield": 0.25,
-      "institutionalOwnership": 99.57000000000001,
+      "dividendYield": 0.23,
+      "institutionalOwnership": 99.568003,
       "shortInterest": 4.853562264448383,
       "beta": 1.747,
       "analystCoverage": 16,
@@ -53487,7 +53781,7 @@
       "debtToEquity": 0.10131048819780868,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:34.893966+00:00",
+      "updatedAt": "2026-11-29T02:08:15.963402+00:00",
       "fundamentalScore": 62,
       "attentionScore": 38,
       "gemScore": 24,
@@ -53547,7 +53841,7 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -38.74933847683762,
+          "value": -38.749335771329186,
           "score": 0.0,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
@@ -53627,7 +53921,7 @@
       "marketCapLocal": 10240845152256.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 64294203559.92627,
+      "marketCapUsd": 64199886923.052246,
       "peRatio": 17.104904,
       "priceToSalesRatio": 3.778727,
       "return3m": -6.470524504895538,
@@ -53645,8 +53939,8 @@
       "grossMargin": 34.535,
       "roic": 14.9285445409387,
       "roe": 11.748999,
-      "dividendYield": 2.1,
-      "institutionalOwnership": 55.993,
+      "dividendYield": 2.06,
+      "institutionalOwnership": 56.023,
       "shortInterest": null,
       "beta": 1.071,
       "analystCoverage": 16,
@@ -53655,7 +53949,7 @@
       "debtToEquity": 0.054496343092552954,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:37.111347+00:00",
+      "updatedAt": "2026-11-29T02:08:18.101245+00:00",
       "fundamentalScore": 49,
       "attentionScore": 41,
       "gemScore": 8,
@@ -53729,8 +54023,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 64294203559.92627,
-          "score": 70.2042955224012,
+          "value": 64199886923.052246,
+          "score": 70.1883565783811,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -53795,7 +54089,7 @@
       "marketCapLocal": 718350188544.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 4509955239.327576,
+      "marketCapUsd": 4503339342.604797,
       "peRatio": 41.722527,
       "priceToSalesRatio": 1.6409756,
       "return3m": -40.46376811594203,
@@ -53813,8 +54107,8 @@
       "grossMargin": 10.045999,
       "roic": 0.1566313293004462,
       "roe": -2.779,
-      "dividendYield": 1.07,
-      "institutionalOwnership": 54.559000000000005,
+      "dividendYield": 0.97,
+      "institutionalOwnership": 54.67100000000001,
       "shortInterest": null,
       "beta": 1.258,
       "analystCoverage": 15,
@@ -53823,7 +54117,7 @@
       "debtToEquity": 0.6115526723918828,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:39.329320+00:00",
+      "updatedAt": "2026-11-29T02:08:20.256680+00:00",
       "fundamentalScore": 21,
       "attentionScore": 48,
       "gemScore": -27,
@@ -53897,8 +54191,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 4509955239.327576,
-          "score": 41.35430578969011,
+          "value": 4503339342.604797,
+          "score": 41.33836684567002,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -53963,7 +54257,7 @@
       "marketCapLocal": 4804708925440.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 30164984345.10376,
+      "marketCapUsd": 30120733701.697998,
       "peRatio": 32.536335,
       "priceToSalesRatio": 9.62077,
       "return3m": -27.65887926809345,
@@ -53981,8 +54275,8 @@
       "grossMargin": 71.36099999999999,
       "roic": 74.33788732917279,
       "roe": 27.926000000000002,
-      "dividendYield": 1.33,
-      "institutionalOwnership": 41.056,
+      "dividendYield": 1.27,
+      "institutionalOwnership": 41.059,
       "shortInterest": null,
       "beta": 1.037,
       "analystCoverage": 20,
@@ -53991,7 +54285,7 @@
       "debtToEquity": null,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:41.549402+00:00",
+      "updatedAt": "2026-11-29T02:08:22.384065+00:00",
       "fundamentalScore": 60,
       "attentionScore": 51,
       "gemScore": 9,
@@ -54065,8 +54359,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 30164984345.10376,
-          "score": 61.98757760660412,
+          "value": 30120733701.697998,
+          "score": 61.97163866258403,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ]
@@ -54130,7 +54424,7 @@
       "marketCapLocal": 2921754263552.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 18343394571.444336,
+      "marketCapUsd": 18316485656.036133,
       "peRatio": 16.571726,
       "priceToSalesRatio": 6.045901,
       "return3m": -45.468537704797996,
@@ -54148,8 +54442,8 @@
       "grossMargin": 33.411,
       "roic": 9.775874330260105,
       "roe": 14.124999999999998,
-      "dividendYield": 0.43,
-      "institutionalOwnership": 64.733005,
+      "dividendYield": 0.39,
+      "institutionalOwnership": 64.735,
       "shortInterest": null,
       "beta": 1.7,
       "analystCoverage": 17,
@@ -54158,7 +54452,7 @@
       "debtToEquity": 0.35002208805772345,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:43.660600+00:00",
+      "updatedAt": "2026-11-29T02:08:24.618841+00:00",
       "fundamentalScore": 47,
       "attentionScore": 35,
       "gemScore": 12,
@@ -54232,8 +54526,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 18343394571.444336,
-          "score": 56.58699269887462,
+          "value": 18316485656.036133,
+          "score": 56.571053754854525,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -54295,7 +54589,7 @@
       "peRatio": 23.953205,
       "priceToSalesRatio": 5.895331,
       "return3m": 0.8602654572212164,
-      "return6m": -1.869061942268373,
+      "return6m": -1.8690511372620182,
       "price": 135.99000549316406,
       "revenueCagrYears": 3,
       "revenueCagr5y": -0.8753232926965393,
@@ -54309,7 +54603,7 @@
       "grossMargin": 46.974,
       "roic": 11.61437433006087,
       "roe": 9.553,
-      "dividendYield": 0.31,
+      "dividendYield": 0.29,
       "institutionalOwnership": 109.865,
       "shortInterest": 5.322377617801047,
       "beta": 1.395,
@@ -54319,7 +54613,7 @@
       "debtToEquity": 0.9602367582334194,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:45.819854+00:00",
+      "updatedAt": "2026-11-29T02:08:26.746505+00:00",
       "fundamentalScore": 47,
       "attentionScore": 48,
       "gemScore": -1,
@@ -54379,8 +54673,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -0.5043982425235782,
-          "score": 27.850859653537746,
+          "value": -0.504392840020401,
+          "score": 27.850867371399428,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -54452,7 +54746,7 @@
       "marketCapLocal": 32536641536.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 204271954.41101837,
+      "marketCapUsd": 203972296.85744476,
       "peRatio": 7.827755,
       "priceToSalesRatio": 1.1051208,
       "return3m": -35.30259365994236,
@@ -54470,7 +54764,7 @@
       "grossMargin": 30.131000000000004,
       "roic": 18.769024845200672,
       "roe": 4.398,
-      "dividendYield": 1.68,
+      "dividendYield": 1.51,
       "institutionalOwnership": 32.569999,
       "shortInterest": null,
       "beta": 1.082,
@@ -54480,7 +54774,7 @@
       "debtToEquity": 0.29862690827274063,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:48.015566+00:00",
+      "updatedAt": "2026-11-29T02:08:29.149946+00:00",
       "fundamentalScore": 40,
       "attentionScore": 8,
       "gemScore": 32,
@@ -54554,8 +54848,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 204271954.41101837,
-          "score": 7.7552186028364085,
+          "value": 203972296.85744476,
+          "score": 7.739279658816322,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ]
@@ -54627,7 +54921,7 @@
       "peRatio": 19.761602,
       "priceToSalesRatio": 3.958852,
       "return3m": -18.833881242947196,
-      "return6m": -18.19140661565305,
+      "return6m": -18.19140034898169,
       "price": 325.9200134277344,
       "revenueCagrYears": 3,
       "revenueCagr5y": 9.769979247934412,
@@ -54641,7 +54935,7 @@
       "grossMargin": 35.154998,
       "roic": 14.820491941415115,
       "roe": 19.549999,
-      "dividendYield": 1.38,
+      "dividendYield": 1.35,
       "institutionalOwnership": 88.446,
       "shortInterest": 2.172279536679537,
       "beta": 1.139,
@@ -54651,7 +54945,7 @@
       "debtToEquity": 0.5421879021879021,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:50.108747+00:00",
+      "updatedAt": "2026-11-29T02:08:31.197612+00:00",
       "fundamentalScore": 44,
       "attentionScore": 49,
       "gemScore": -5,
@@ -54711,8 +55005,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -18.512643929300125,
-          "score": 2.1247943867141066,
+          "value": -18.512640795964444,
+          "score": 2.1247988629079373,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -54794,9 +55088,9 @@
       "marketCapUsd": 141975874644.4336,
       "peRatio": 17.485628,
       "priceToSalesRatio": 3.0777988,
-      "return3m": -25.644942799224278,
-      "return6m": -22.720058698828286,
-      "price": 219.0500030517578,
+      "return3m": -23.594730179935105,
+      "return6m": -21.87333965592717,
+      "price": 220.1999969482422,
       "revenueCagrYears": 3,
       "revenueCagr5y": 5.518510129741738,
       "revenueGrowthYoY": 5.239430713181139,
@@ -54809,8 +55103,8 @@
       "grossMargin": 42.117,
       "roic": 14.313225740795238,
       "roe": 18.620001,
-      "dividendYield": 1.94,
-      "institutionalOwnership": 49.27,
+      "dividendYield": 1.92,
+      "institutionalOwnership": 49.264,
       "shortInterest": null,
       "beta": 1.203,
       "analystCoverage": 23,
@@ -54819,7 +55113,7 @@
       "debtToEquity": 0.7388735071697178,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:52.227140+00:00",
+      "updatedAt": "2026-11-29T02:08:33.368563+00:00",
       "fundamentalScore": 41,
       "attentionScore": 44,
       "gemScore": -3,
@@ -54879,7 +55173,7 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -24.182500749026282,
+          "value": -22.73403491793114,
           "score": 0.0,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
@@ -54977,8 +55271,8 @@
       "grossMargin": 21.787001,
       "roic": 45.75098814229249,
       "roe": 93.03500700000001,
-      "dividendYield": 0.28,
-      "institutionalOwnership": 79.940003,
+      "dividendYield": 0.27,
+      "institutionalOwnership": 79.985,
       "shortInterest": 3.6062697627152933,
       "beta": 1.058,
       "analystCoverage": 33,
@@ -54987,7 +55281,7 @@
       "debtToEquity": 0.10484881016281983,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:54.292230+00:00",
+      "updatedAt": "2026-11-29T02:08:35.381633+00:00",
       "fundamentalScore": 48,
       "attentionScore": 58,
       "gemScore": -10,
@@ -55127,7 +55421,7 @@
       "marketCapLocal": 6587934572544.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 41360454156.78516,
+      "marketCapUsd": 41299780274.54297,
       "peRatio": 23.913153,
       "priceToSalesRatio": 1.2094601,
       "return3m": 14.558974085200932,
@@ -55145,8 +55439,8 @@
       "grossMargin": 33.885,
       "roic": 8.619153550229864,
       "roe": 9.783,
-      "dividendYield": 1.55,
-      "institutionalOwnership": 56.079,
+      "dividendYield": 1.56,
+      "institutionalOwnership": 56.129,
       "shortInterest": null,
       "beta": 0.527,
       "analystCoverage": 14,
@@ -55155,7 +55449,7 @@
       "debtToEquity": 0.33631398994423983,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:56.298989+00:00",
+      "updatedAt": "2026-11-29T02:08:37.480763+00:00",
       "fundamentalScore": 31,
       "attentionScore": 52,
       "gemScore": -21,
@@ -55229,8 +55523,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 41360454156.78516,
-          "score": 65.4146324716242,
+          "value": 41299780274.54297,
+          "score": 65.39869352760411,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -55288,7 +55582,7 @@
       "marketCapLocal": 3664059039744.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 23003741805.918457,
+      "marketCapUsd": 22969996375.65381,
       "peRatio": 17.9037,
       "priceToSalesRatio": 3.679125,
       "return3m": -17.543633540508814,
@@ -55306,7 +55600,7 @@
       "grossMargin": 46.762002,
       "roic": 9.551691309828497,
       "roe": 10.5270006,
-      "dividendYield": 1.77,
+      "dividendYield": 1.7,
       "institutionalOwnership": 53.798,
       "shortInterest": null,
       "beta": 0.854,
@@ -55316,7 +55610,7 @@
       "debtToEquity": 0.0024074625666047306,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:21:58.683665+00:00",
+      "updatedAt": "2026-11-29T02:08:39.705125+00:00",
       "fundamentalScore": 46,
       "attentionScore": 38,
       "gemScore": 8,
@@ -55390,8 +55684,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 23003741805.918457,
-          "score": 59.04496211075504,
+          "value": 22969996375.65381,
+          "score": 59.02902316673495,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -55446,15 +55740,15 @@
           "eps": 1.9
         }
       ],
-      "marketCapLocal": 30271574016.0,
+      "marketCapLocal": 30277707776.0,
       "marketCapCurrency": "EUR",
       "financialCurrency": "EUR",
-      "marketCapUsd": 33214365444.770508,
+      "marketCapUsd": 33221095486.16455,
       "peRatio": 15.505694,
-      "priceToSalesRatio": 1.354554,
-      "return3m": -17.437603674397746,
-      "return6m": -35.62114706899586,
-      "price": 99.23999786376953,
+      "priceToSalesRatio": 1.3548286,
+      "return3m": -13.62083446292026,
+      "return6m": -32.83532707405538,
+      "price": 101.1500015258789,
       "revenueCagrYears": 3,
       "revenueCagr5y": 6.940592757821373,
       "revenueGrowthYoY": 15.411723246799014,
@@ -55468,7 +55762,7 @@
       "roic": 11.976195161577646,
       "roe": 16.82,
       "dividendYield": 0.91,
-      "institutionalOwnership": 62.67,
+      "institutionalOwnership": 62.669,
       "shortInterest": null,
       "beta": 0.931,
       "analystCoverage": 21,
@@ -55477,7 +55771,7 @@
       "debtToEquity": 0.8044485634847081,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:00.750159+00:00",
+      "updatedAt": "2026-11-29T02:08:41.682304+00:00",
       "fundamentalScore": 40,
       "attentionScore": 38,
       "gemScore": 2,
@@ -55537,7 +55831,7 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -26.5293753716968,
+          "value": -23.22808076848782,
           "score": 0.0,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
@@ -55551,8 +55845,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 33214365444.770508,
-          "score": 63.033148993225815,
+          "value": 33221095486.16455,
+          "score": 63.03534873701434,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -55617,7 +55911,7 @@
       "marketCapLocal": 1282119303168.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 8049417625.246948,
+      "marketCapUsd": 8037609500.141235,
       "peRatio": 6.143782,
       "priceToSalesRatio": 0.8937164,
       "return3m": -49.59143453607666,
@@ -55635,8 +55929,8 @@
       "grossMargin": 18.863000999999997,
       "roic": 6.837374602718698,
       "roe": 28.449999999999996,
-      "dividendYield": 1.33,
-      "institutionalOwnership": 55.46,
+      "dividendYield": 1.21,
+      "institutionalOwnership": 55.467999999999996,
       "shortInterest": null,
       "beta": 1.233,
       "analystCoverage": 10,
@@ -55645,7 +55939,7 @@
       "debtToEquity": 0.7897484222439624,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:02.966886+00:00",
+      "updatedAt": "2026-11-29T02:08:43.828515+00:00",
       "fundamentalScore": 30,
       "attentionScore": 21,
       "gemScore": 9,
@@ -55719,8 +56013,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 8049417625.246948,
-          "score": 47.64411150829336,
+          "value": 8037609500.141235,
+          "score": 47.62817256427328,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -55785,7 +56079,7 @@
       "marketCapLocal": 3642808336384.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 22870325371.30725,
+      "marketCapUsd": 22836775656.810425,
       "peRatio": 7.2629113,
       "priceToSalesRatio": 2.4435308,
       "return3m": -55.79360017538983,
@@ -55803,8 +56097,8 @@
       "grossMargin": 33.477002,
       "roic": 31.086378908921503,
       "roe": 45.123002,
-      "dividendYield": 2.97,
-      "institutionalOwnership": 51.641999999999996,
+      "dividendYield": 2.8,
+      "institutionalOwnership": 51.642999999999994,
       "shortInterest": null,
       "beta": 0.845,
       "analystCoverage": 13,
@@ -55813,7 +56107,7 @@
       "debtToEquity": 0.1813332714690042,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:05.359548+00:00",
+      "updatedAt": "2026-11-29T02:08:45.994980+00:00",
       "fundamentalScore": 63,
       "attentionScore": 26,
       "gemScore": 37,
@@ -55887,8 +56181,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 22870325371.30725,
-          "score": 58.981808581673015,
+          "value": 22836775656.810425,
+          "score": 58.96586963765292,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ]
@@ -55963,7 +56257,7 @@
       "grossMargin": 22.610001,
       "roic": 9.783797587638016,
       "roe": 28.269,
-      "dividendYield": 0.95,
+      "dividendYield": 0.93,
       "institutionalOwnership": 92.667997,
       "shortInterest": 3.9296232017924067,
       "beta": 0.725,
@@ -55973,7 +56267,7 @@
       "debtToEquity": 1.6357032569106205,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:07.393361+00:00",
+      "updatedAt": "2026-11-29T02:08:48.205716+00:00",
       "fundamentalScore": 36,
       "attentionScore": 38,
       "gemScore": -2,
@@ -56115,9 +56409,9 @@
       "marketCapUsd": 111261934174.86328,
       "peRatio": 13.433848,
       "priceToSalesRatio": 2.2919812,
-      "return3m": -17.709940900897497,
-      "return6m": -26.948053618407954,
-      "price": 117.0,
+      "return3m": -15.523108336860153,
+      "return6m": -25.26962409204797,
+      "price": 119.18000030517578,
       "revenueCagrYears": 3,
       "revenueCagr5y": 12.44486956631128,
       "revenueGrowthYoY": 13.22005271643166,
@@ -56130,8 +56424,8 @@
       "grossMargin": 22.259001,
       "roic": 285.2255790001027,
       "roe": 36.879003,
-      "dividendYield": 0.62,
-      "institutionalOwnership": 57.655996,
+      "dividendYield": 0.6,
+      "institutionalOwnership": 57.662,
       "shortInterest": null,
       "beta": 1.865,
       "analystCoverage": 28,
@@ -56140,7 +56434,7 @@
       "debtToEquity": 0.26548277708370516,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:09.654061+00:00",
+      "updatedAt": "2026-11-29T02:08:50.184766+00:00",
       "fundamentalScore": 57,
       "attentionScore": 44,
       "gemScore": 13,
@@ -56200,7 +56494,7 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -22.328997259652724,
+          "value": -20.396366214454062,
           "score": 0.0,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
@@ -56272,7 +56566,7 @@
       "marketCapLocal": 376150589440.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 2361553388.1316376,
+      "marketCapUsd": 2358089098.024063,
       "peRatio": 52.49042,
       "priceToSalesRatio": 5.5444274,
       "return3m": -29.921420770213736,
@@ -56290,8 +56584,8 @@
       "grossMargin": 33.821,
       "roic": 2.346044883716601,
       "roe": 5.337,
-      "dividendYield": 0.87,
-      "institutionalOwnership": 35.863,
+      "dividendYield": 0.81,
+      "institutionalOwnership": 36.501,
       "shortInterest": null,
       "beta": 0.992,
       "analystCoverage": 10,
@@ -56300,7 +56594,7 @@
       "debtToEquity": 0.22472418611462078,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:11.707979+00:00",
+      "updatedAt": "2026-11-29T02:08:52.564442+00:00",
       "fundamentalScore": 37,
       "attentionScore": 44,
       "gemScore": -7,
@@ -56374,8 +56668,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 2361553388.1316376,
-          "score": 34.32994420524842,
+          "value": 2358089098.024063,
+          "score": 34.31400526122833,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -56433,7 +56727,7 @@
       "marketCapLocal": 392274444288.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 2462782377.5710144,
+      "marketCapUsd": 2459169589.1959534,
       "peRatio": 31.868744,
       "priceToSalesRatio": 1.1553183,
       "return3m": -23.92122150918345,
@@ -56451,7 +56745,7 @@
       "grossMargin": 31.202,
       "roic": 5.839595927841068,
       "roe": 7.539,
-      "dividendYield": 2.51,
+      "dividendYield": 2.39,
       "institutionalOwnership": 44.469002,
       "shortInterest": null,
       "beta": 0.961,
@@ -56461,7 +56755,7 @@
       "debtToEquity": 0.2198932085962667,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:13.857940+00:00",
+      "updatedAt": "2026-11-29T02:08:54.677690+00:00",
       "fundamentalScore": 38,
       "attentionScore": 34,
       "gemScore": 4,
@@ -56535,8 +56829,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 2462782377.5710144,
-          "score": 34.78565093345541,
+          "value": 2459169589.1959534,
+          "score": 34.76971198943532,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -56601,7 +56895,7 @@
       "marketCapLocal": 876904972288.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 5505395888.011841,
+      "marketCapUsd": 5497319725.682007,
       "peRatio": 16.496656,
       "priceToSalesRatio": 1.545139,
       "return3m": -31.21002068894721,
@@ -56619,8 +56913,8 @@
       "grossMargin": 35.161,
       "roic": 6.418582996498498,
       "roe": 7.643,
-      "dividendYield": 2.24,
-      "institutionalOwnership": 58.349,
+      "dividendYield": 2.13,
+      "institutionalOwnership": 58.348,
       "shortInterest": null,
       "beta": 1.278,
       "analystCoverage": 18,
@@ -56629,7 +56923,7 @@
       "debtToEquity": 0.25820094221391315,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:15.932142+00:00",
+      "updatedAt": "2026-11-29T02:08:56.682595+00:00",
       "fundamentalScore": 33,
       "attentionScore": 31,
       "gemScore": 2,
@@ -56703,8 +56997,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 5505395888.011841,
-          "score": 43.5197138537983,
+          "value": 5497319725.682007,
+          "score": 43.50377490977822,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -56787,8 +57081,8 @@
       "grossMargin": 69.694,
       "roic": 8.264012842961941,
       "roe": 15.068999999999999,
-      "dividendYield": 0.77,
-      "institutionalOwnership": 104.18,
+      "dividendYield": 0.74,
+      "institutionalOwnership": 104.18099999999998,
       "shortInterest": 3.687244050679762,
       "beta": 1.475,
       "analystCoverage": 20,
@@ -56797,7 +57091,7 @@
       "debtToEquity": 0.05133450543970411,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:17.982015+00:00",
+      "updatedAt": "2026-11-29T02:08:58.724832+00:00",
       "fundamentalScore": 46,
       "attentionScore": 38,
       "gemScore": 8,
@@ -56930,7 +57224,7 @@
       "marketCapLocal": 910394064896.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 5715647532.789581,
+      "marketCapUsd": 5707262940.9756775,
       "peRatio": 17.080458,
       "priceToSalesRatio": 1.1391788,
       "return3m": -25.94089855268966,
@@ -56948,8 +57242,8 @@
       "grossMargin": 47.737,
       "roic": 4.508431526660757,
       "roe": 6.363,
-      "dividendYield": 2.47,
-      "institutionalOwnership": 56.846,
+      "dividendYield": 2.38,
+      "institutionalOwnership": 56.848997000000004,
       "shortInterest": null,
       "beta": 1.2,
       "analystCoverage": 11,
@@ -56958,7 +57252,7 @@
       "debtToEquity": 0.28856720721151835,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:20.119829+00:00",
+      "updatedAt": "2026-11-29T02:09:01.022259+00:00",
       "fundamentalScore": 37,
       "attentionScore": 27,
       "gemScore": 10,
@@ -57032,8 +57326,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 5715647532.789581,
-          "score": 43.92663598196094,
+          "value": 5707262940.9756775,
+          "score": 43.91069703794086,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -57095,7 +57389,7 @@
       "marketCapLocal": 9575305576448.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 60115804577.42041,
+      "marketCapUsd": 60027617459.50342,
       "peRatio": 28.32748,
       "priceToSalesRatio": 1.522938,
       "return3m": -15.497899033661328,
@@ -57113,8 +57407,8 @@
       "grossMargin": 33.341,
       "roic": 8.798569869888434,
       "roe": 12.0979995,
-      "dividendYield": 1.35,
-      "institutionalOwnership": 51.458000000000006,
+      "dividendYield": 1.28,
+      "institutionalOwnership": 51.463,
       "shortInterest": null,
       "beta": 0.81,
       "analystCoverage": 16,
@@ -57123,7 +57417,7 @@
       "debtToEquity": 0.08101169734355634,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:22.301918+00:00",
+      "updatedAt": "2026-11-29T02:09:03.074018+00:00",
       "fundamentalScore": 35,
       "attentionScore": 26,
       "gemScore": 9,
@@ -57197,8 +57491,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 60115804577.42041,
-          "score": 69.47471659974569,
+          "value": 60027617459.50342,
+          "score": 69.4587776557256,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -57282,7 +57576,7 @@
       "roic": -26.072188960970376,
       "roe": -20.150000000000002,
       "dividendYield": 0.0,
-      "institutionalOwnership": 75.541,
+      "institutionalOwnership": 75.52600000000001,
       "shortInterest": 15.631800508144334,
       "beta": 2.819,
       "analystCoverage": 9,
@@ -57291,7 +57585,7 @@
       "debtToEquity": 2.2077997364953887,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:24.365606+00:00",
+      "updatedAt": "2026-11-29T02:09:05.058615+00:00",
       "fundamentalScore": 15,
       "attentionScore": 20,
       "gemScore": -5,
@@ -57424,7 +57718,7 @@
       "marketCapLocal": 2073399918592.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 13017245593.028198,
+      "marketCapUsd": 12998149892.984985,
       "peRatio": 15.504687,
       "priceToSalesRatio": 0.6325688,
       "return3m": -3.4242273347559555,
@@ -57442,8 +57736,8 @@
       "grossMargin": 33.723,
       "roic": 6.470993444286625,
       "roe": 9.690999999999999,
-      "dividendYield": 3.14,
-      "institutionalOwnership": 51.21,
+      "dividendYield": 3.09,
+      "institutionalOwnership": 51.242,
       "shortInterest": null,
       "beta": 0.665,
       "analystCoverage": 11,
@@ -57452,7 +57746,7 @@
       "debtToEquity": 0.4841948058353073,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:26.573433+00:00",
+      "updatedAt": "2026-11-29T02:09:07.251518+00:00",
       "fundamentalScore": 29,
       "attentionScore": 38,
       "gemScore": -9,
@@ -57526,8 +57820,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 13017245593.028198,
-          "score": 52.86297746621451,
+          "value": 12998149892.984985,
+          "score": 52.847038522194424,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -57585,7 +57879,7 @@
       "marketCapLocal": 2026549280768.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 12723107326.080078,
+      "marketCapUsd": 12704443113.333984,
       "peRatio": 20.558674,
       "priceToSalesRatio": 0.73680675,
       "return3m": 8.582519668367544,
@@ -57603,8 +57897,8 @@
       "grossMargin": 20.552,
       "roic": 3.3261851387408212,
       "roe": 6.436,
-      "dividendYield": 1.47,
-      "institutionalOwnership": 50.146,
+      "dividendYield": 1.44,
+      "institutionalOwnership": 50.14999999999999,
       "shortInterest": null,
       "beta": 0.478,
       "analystCoverage": 10,
@@ -57613,7 +57907,7 @@
       "debtToEquity": 0.5030721232315848,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:28.862544+00:00",
+      "updatedAt": "2026-11-29T02:09:09.615744+00:00",
       "fundamentalScore": 25,
       "attentionScore": 53,
       "gemScore": -28,
@@ -57687,8 +57981,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 12723107326.080078,
-          "score": 52.61482976741119,
+          "value": 12704443113.333984,
+          "score": 52.598890823391095,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -57771,7 +58065,7 @@
       "grossMargin": 45.078,
       "roic": 9.390373737712512,
       "roe": 26.737,
-      "dividendYield": 5.07,
+      "dividendYield": 4.98,
       "institutionalOwnership": 31.813000000000002,
       "shortInterest": 2.690292315924788,
       "beta": 1.147,
@@ -57781,7 +58075,7 @@
       "debtToEquity": 0.8307846308955729,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:31.271153+00:00",
+      "updatedAt": "2026-11-29T02:09:11.660792+00:00",
       "fundamentalScore": 48,
       "attentionScore": 31,
       "gemScore": 17,
@@ -57921,7 +58215,7 @@
       "marketCapLocal": 109487374336.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 687385018.340004,
+      "marketCapUsd": 686376656.1614914,
       "peRatio": 17.014742,
       "priceToSalesRatio": 2.3204322,
       "return3m": -23.19778188539741,
@@ -57939,7 +58233,7 @@
       "grossMargin": 51.554,
       "roic": 20.42495099809032,
       "roe": 17.828,
-      "dividendYield": 3.02,
+      "dividendYield": 2.89,
       "institutionalOwnership": 21.558,
       "shortInterest": null,
       "beta": 1.037,
@@ -57949,7 +58243,7 @@
       "debtToEquity": null,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:33.540062+00:00",
+      "updatedAt": "2026-11-29T02:09:13.949159+00:00",
       "fundamentalScore": 40,
       "attentionScore": 26,
       "gemScore": 14,
@@ -58023,8 +58317,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 687385018.340004,
-          "score": 20.93000155976794,
+          "value": 686376656.1614914,
+          "score": 20.914062615747852,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -58100,7 +58394,7 @@
       "grossMargin": 41.259997999999996,
       "roic": 9.07394235735054,
       "roe": 13.379,
-      "dividendYield": 0.27,
+      "dividendYield": 0.28,
       "institutionalOwnership": 96.012,
       "shortInterest": 1.27173446725364,
       "beta": 0.845,
@@ -58110,7 +58404,7 @@
       "debtToEquity": 0.7374501469844776,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:35.628934+00:00",
+      "updatedAt": "2026-11-29T02:09:16.382426+00:00",
       "fundamentalScore": 40,
       "attentionScore": 68,
       "gemScore": -28,
@@ -58278,7 +58572,7 @@
       "debtToEquity": 0.3749191000114212,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:37.671720+00:00",
+      "updatedAt": "2026-11-29T02:09:18.380684+00:00",
       "fundamentalScore": 39,
       "attentionScore": 60,
       "gemScore": -21,
@@ -58418,7 +58712,7 @@
       "marketCapLocal": 1345595506688.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 8447934729.02594,
+      "marketCapUsd": 8435541997.6744995,
       "peRatio": 21.71117,
       "priceToSalesRatio": 2.2947853,
       "return3m": 14.016048778095024,
@@ -58436,7 +58730,7 @@
       "grossMargin": 45.286998,
       "roic": 13.40543295193073,
       "roe": 11.9090006,
-      "dividendYield": 1.53,
+      "dividendYield": 1.5,
       "institutionalOwnership": 54.492,
       "shortInterest": null,
       "beta": 0.738,
@@ -58446,7 +58740,7 @@
       "debtToEquity": 0.018548893666339324,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:39.840991+00:00",
+      "updatedAt": "2026-11-29T02:09:20.775779+00:00",
       "fundamentalScore": 41,
       "attentionScore": 47,
       "gemScore": -6,
@@ -58520,8 +58814,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 8447934729.02594,
-          "score": 48.16876374322185,
+          "value": 8435541997.6744995,
+          "score": 48.15282479920177,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -58586,12 +58880,12 @@
       "marketCapLocal": 46907383808.0,
       "marketCapCurrency": "CHF",
       "financialCurrency": "CHF",
-      "marketCapUsd": 56210163870.84375,
+      "marketCapUsd": 56129451888.8457,
       "peRatio": 29.727007,
       "priceToSalesRatio": 6.8268642,
-      "return3m": 15.816860226945783,
-      "return6m": 36.59234938226716,
-      "price": 667.7999877929688,
+      "return3m": 16.233989230643285,
+      "return6m": 36.67073340001161,
+      "price": 671.5999755859375,
       "revenueCagrYears": 3,
       "revenueCagr5y": 1.623300156343599,
       "revenueGrowthYoY": 19.17883211678832,
@@ -58604,8 +58898,8 @@
       "grossMargin": 37.141999999999996,
       "roic": 9.554990295789176,
       "roe": 12.895000000000001,
-      "dividendYield": 0.75,
-      "institutionalOwnership": 58.675,
+      "dividendYield": 0.74,
+      "institutionalOwnership": 58.67400000000001,
       "shortInterest": null,
       "beta": 0.802,
       "analystCoverage": 23,
@@ -58614,7 +58908,7 @@
       "debtToEquity": 0.5737394161506382,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:41.944677+00:00",
+      "updatedAt": "2026-11-29T02:09:22.956900+00:00",
       "fundamentalScore": 50,
       "attentionScore": 67,
       "gemScore": -17,
@@ -58674,8 +58968,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": 26.204604804606472,
-          "score": 66.00657829229496,
+          "value": 26.45236131532745,
+          "score": 66.3605161647535,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -58688,8 +58982,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 56210163870.84375,
-          "score": 68.7453712850985,
+          "value": 56129451888.8457,
+          "score": 68.72977003250409,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -58754,8 +59048,8 @@
       "marketCapLocal": 65536360710144.0,
       "marketCapCurrency": "KRW",
       "financialCurrency": "KRW",
-      "marketCapUsd": 48779229661.04297,
-      "peRatio": 29.119719,
+      "marketCapUsd": 49131389192.0918,
+      "peRatio": 29.12397,
       "priceToSalesRatio": 12.240496,
       "return3m": -15.509693558474048,
       "return6m": -5.192982456140351,
@@ -58773,7 +59067,7 @@
       "roic": 22.873256519477703,
       "roe": 16.715,
       "dividendYield": 0.0,
-      "institutionalOwnership": 16.379999,
+      "institutionalOwnership": 16.381,
       "shortInterest": null,
       "beta": 0.148,
       "analystCoverage": 28,
@@ -58782,11 +59076,11 @@
       "debtToEquity": 0.12442366009573831,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:43.966860+00:00",
+      "updatedAt": "2026-11-29T02:09:24.942946+00:00",
       "fundamentalScore": 77,
       "attentionScore": 54,
       "gemScore": 23,
-      "valuationToThemeMedian": 1.1846078173968007,
+      "valuationToThemeMedian": 1.184780750653188,
       "fundamentalComponents": [
         {
           "id": "revenue-cagr",
@@ -58835,8 +59129,8 @@
         {
           "id": "valuation",
           "label": "相対バリュエーション",
-          "value": 1.1846078173968007,
-          "score": 59.230390869840036,
+          "value": 1.184780750653188,
+          "score": 59.2390375326594,
           "detail": "テーマ内PERまたはPSR中央値との比較"
         },
         {
@@ -58856,8 +59150,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 48779229661.04297,
-          "score": 67.20587343747071,
+          "value": 49131389192.0918,
+          "score": 67.28397610007839,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ]
@@ -58921,7 +59215,7 @@
       "marketCapLocal": 3891665305600.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 24432702342.95349,
+      "marketCapUsd": 24396860693.362427,
       "peRatio": 25.905922,
       "priceToSalesRatio": 3.1861079,
       "return3m": 2.442852800631348,
@@ -58939,8 +59233,8 @@
       "grossMargin": 53.172,
       "roic": 7.985544795503781,
       "roe": 7.487000000000001,
-      "dividendYield": 1.34,
-      "institutionalOwnership": 68.067,
+      "dividendYield": 1.36,
+      "institutionalOwnership": 68.065,
       "shortInterest": null,
       "beta": 0.311,
       "analystCoverage": 13,
@@ -58949,7 +59243,7 @@
       "debtToEquity": 0.23969317940131613,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:46.081224+00:00",
+      "updatedAt": "2026-11-29T02:09:27.157591+00:00",
       "fundamentalScore": 38,
       "attentionScore": 48,
       "gemScore": -10,
@@ -59023,8 +59317,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 24432702342.95349,
-          "score": 59.69928760324267,
+          "value": 24396860693.362427,
+          "score": 59.68334865922258,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ]
@@ -59088,7 +59382,7 @@
       "marketCapLocal": 273739792384.0,
       "marketCapCurrency": "JPY",
       "financialCurrency": "JPY",
-      "marketCapUsd": 1718596626.7746658,
+      "marketCapUsd": 1716075524.6378403,
       "peRatio": 14.068854,
       "priceToSalesRatio": 0.40099698,
       "return3m": -5.687276419806786,
@@ -59106,7 +59400,7 @@
       "grossMargin": 31.546999999999997,
       "roic": 2.4589103946934583,
       "roe": 4.042,
-      "dividendYield": 2.09,
+      "dividendYield": 2.08,
       "institutionalOwnership": 32.251999999999995,
       "shortInterest": null,
       "beta": -0.001,
@@ -59116,7 +59410,7 @@
       "debtToEquity": 2.3386121204161743,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:48.409968+00:00",
+      "updatedAt": "2026-11-29T02:09:29.536650+00:00",
       "fundamentalScore": 16,
       "attentionScore": 23,
       "gemScore": -7,
@@ -59190,8 +59484,8 @@
         {
           "id": "market-cap",
           "label": "時価総額",
-          "value": 1718596626.7746658,
-          "score": 30.879348875830363,
+          "value": 1716075524.6378403,
+          "score": 30.863409931810278,
           "detail": "規模が大きいほど発見済みとして評価"
         }
       ],
@@ -59260,7 +59554,7 @@
       "peRatio": 19.485151,
       "priceToSalesRatio": 2.123437,
       "return3m": 1.7292807623830069,
-      "return6m": -14.827038334605666,
+      "return6m": -14.827046654637213,
       "price": 266.0899963378906,
       "revenueCagrYears": 3,
       "revenueCagr5y": 8.619178709998355,
@@ -59274,8 +59568,8 @@
       "grossMargin": 25.552000000000003,
       "roic": 6.021209220776811,
       "roe": 10.03,
-      "dividendYield": 1.91,
-      "institutionalOwnership": 89.825994,
+      "dividendYield": 1.88,
+      "institutionalOwnership": 89.836997,
       "shortInterest": 2.219066989387201,
       "beta": 0.455,
       "analystCoverage": 22,
@@ -59284,7 +59578,7 @@
       "debtToEquity": 0.5661319073083779,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:50.470299+00:00",
+      "updatedAt": "2026-11-29T02:09:31.582427+00:00",
       "fundamentalScore": 27,
       "attentionScore": 49,
       "gemScore": -22,
@@ -59344,8 +59638,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -6.548878786111329,
-          "score": 19.215887448412385,
+          "value": -6.548882946127103,
+          "score": 19.21588150553271,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -59427,9 +59721,9 @@
       "marketCapUsd": 33023135644.211426,
       "peRatio": 17.993166,
       "priceToSalesRatio": 1.4060211,
-      "return3m": -2.0301682656138533,
-      "return6m": 0.8129190280795111,
-      "price": 50.66999816894531,
+      "return3m": 2.2135182860000757,
+      "return6m": 3.027346846639548,
+      "price": 52.18000030517578,
       "revenueCagrYears": 3,
       "revenueCagr5y": 9.8500001701594,
       "revenueGrowthYoY": 9.79564262793447,
@@ -59452,10 +59746,10 @@
       "debtToEquity": 0.46956066945606695,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:52.612062+00:00",
+      "updatedAt": "2026-11-29T02:09:33.842439+00:00",
       "fundamentalScore": 37,
-      "attentionScore": 47,
-      "gemScore": -10,
+      "attentionScore": 49,
+      "gemScore": -12,
       "valuationToThemeMedian": 0.9234296413715244,
       "fundamentalComponents": [
         {
@@ -59512,8 +59806,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -0.6086246187671711,
-          "score": 27.701964830332614,
+          "value": 2.6204325663198116,
+          "score": 32.31490366617116,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -59613,7 +59907,7 @@
       "debtToEquity": 0.34269410638105186,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:54.688414+00:00",
+      "updatedAt": "2026-11-29T02:09:35.945195+00:00",
       "fundamentalScore": 44,
       "attentionScore": 41,
       "gemScore": 3,
@@ -59772,7 +60066,7 @@
       "roic": -23.64816668359585,
       "roe": -17.003,
       "dividendYield": 0.0,
-      "institutionalOwnership": 89.789003,
+      "institutionalOwnership": 89.79,
       "shortInterest": 2.747578723997223,
       "beta": 1.367,
       "analystCoverage": 32,
@@ -59781,7 +60075,7 @@
       "debtToEquity": 2.41126142210081,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:56.842909+00:00",
+      "updatedAt": "2026-11-29T02:09:37.940149+00:00",
       "fundamentalScore": 39,
       "attentionScore": 72,
       "gemScore": -33,
@@ -59940,7 +60234,7 @@
       "roic": -3.347464932503183,
       "roe": 13.442001000000001,
       "dividendYield": 0.0,
-      "institutionalOwnership": 72.199994,
+      "institutionalOwnership": 72.233003,
       "shortInterest": 12.033728169858186,
       "beta": null,
       "analystCoverage": 25,
@@ -59949,7 +60243,7 @@
       "debtToEquity": 0.011059592524254902,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:22:58.685884+00:00",
+      "updatedAt": "2026-11-29T02:09:39.977511+00:00",
       "fundamentalScore": 55,
       "attentionScore": 41,
       "gemScore": 14,
@@ -60093,7 +60387,7 @@
       "peRatio": 33.91177,
       "priceToSalesRatio": 10.881368,
       "return3m": 12.234103326182636,
-      "return6m": 15.081035249829219,
+      "return6m": 15.081046522322971,
       "price": 358.5400085449219,
       "revenueCagrYears": 3,
       "revenueCagr5y": 7.701326503022221,
@@ -60108,7 +60402,7 @@
       "roic": 96.83981553317943,
       "roe": 142.25699999999998,
       "dividendYield": 0.3,
-      "institutionalOwnership": 66.494006,
+      "institutionalOwnership": 66.498,
       "shortInterest": 0.9872645897223142,
       "beta": 1.089,
       "analystCoverage": 39,
@@ -60117,7 +60411,7 @@
       "debtToEquity": 0.7146833432952995,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:01.003332+00:00",
+      "updatedAt": "2026-11-29T02:09:42.116098+00:00",
       "fundamentalScore": 63,
       "attentionScore": 79,
       "gemScore": -16,
@@ -60177,8 +60471,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": 13.657569288005927,
-          "score": 48.08224184000847,
+          "value": 13.657574924252803,
+          "score": 48.082249891789715,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -60275,8 +60569,8 @@
       "grossMargin": 63.956999999999994,
       "roic": 11.757814694263123,
       "roe": 41.192,
-      "dividendYield": 1.93,
-      "institutionalOwnership": 44.58,
+      "dividendYield": 1.87,
+      "institutionalOwnership": 44.579,
       "shortInterest": 1.6796804648590242,
       "beta": 1.778,
       "analystCoverage": 40,
@@ -60285,7 +60579,7 @@
       "debtToEquity": 3.674343652959443,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:03.046132+00:00",
+      "updatedAt": "2026-11-29T02:09:44.242195+00:00",
       "fundamentalScore": 44,
       "attentionScore": 45,
       "gemScore": -1,
@@ -60442,8 +60736,8 @@
       "grossMargin": 81.03399999999999,
       "roic": 26.686353082843933,
       "roe": 32.263999999999996,
-      "dividendYield": 0.34,
-      "institutionalOwnership": 78.704,
+      "dividendYield": 0.33,
+      "institutionalOwnership": 78.707004,
       "shortInterest": 2.7044697821691086,
       "beta": 1.279,
       "analystCoverage": 58,
@@ -60452,7 +60746,7 @@
       "debtToEquity": 0.38618965858508675,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:05.170163+00:00",
+      "updatedAt": "2026-11-29T02:09:46.212962+00:00",
       "fundamentalScore": 74,
       "attentionScore": 65,
       "gemScore": 9,
@@ -60535,7 +60829,7 @@
     {
       "ticker": "NFLX",
       "companyName": "Netflix, Inc.",
-      "businessSummary": "Netflix, Inc. provides entertainment services worldwide. The company offers television (TV) series, documentaries, feature films, games, and live programming across various genres and languages. It also provides members the ability to receive streaming content through a host of internet-connected devices, including TVs, digital video players, TV set-top boxes, and mobile devices. Netflix, Inc. was incorporated in 1997 and is headquartered in Los Gatos, California.",
+      "businessSummary": "Netflix, Inc. provides entertainment services worldwide. The company offers television (TV) series, documentaries, feature films, games, and live programming across various genres and languages. It also provides members the ability to receive streaming content through a host of internet-connected devices, including TVs, digital video players, TV set-top boxes, and mobile devices. The company comprises a 55-acre film and television production lot in Studio City, Los Angeles. Netflix, Inc. was incorporated in 1997 and is headquartered in Los Gatos, California.",
       "countryCode": "US",
       "countryName": "United States",
       "region": "us",
@@ -60610,7 +60904,7 @@
       "roic": 35.92762177506294,
       "roe": 53.46300000000001,
       "dividendYield": 0.0,
-      "institutionalOwnership": 82.725996,
+      "institutionalOwnership": 82.728994,
       "shortInterest": 2.1980524715307768,
       "beta": 1.606,
       "analystCoverage": 43,
@@ -60619,7 +60913,7 @@
       "debtToEquity": 0.5433992418249104,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:07.187033+00:00",
+      "updatedAt": "2026-11-29T02:09:48.187308+00:00",
       "fundamentalScore": 65,
       "attentionScore": 51,
       "gemScore": 14,
@@ -60770,7 +61064,7 @@
       "roic": 14.325840148926472,
       "roe": 27.416,
       "dividendYield": 0.0,
-      "institutionalOwnership": 69.071,
+      "institutionalOwnership": 69.074,
       "shortInterest": 0.9359092904956691,
       "beta": 1.503,
       "analystCoverage": 60,
@@ -60779,7 +61073,7 @@
       "debtToEquity": 0.37217228418863196,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:09.218841+00:00",
+      "updatedAt": "2026-11-29T02:09:50.281468+00:00",
       "fundamentalScore": 43,
       "attentionScore": 61,
       "gemScore": -18,
@@ -60936,8 +61230,8 @@
       "grossMargin": 32.614,
       "roic": 20.706427949959213,
       "roe": 94.803,
-      "dividendYield": 2.58,
-      "institutionalOwnership": 76.434,
+      "dividendYield": 2.57,
+      "institutionalOwnership": 76.435,
       "shortInterest": 1.3026197053800892,
       "beta": 0.947,
       "analystCoverage": 32,
@@ -60946,7 +61240,7 @@
       "debtToEquity": 5.100288769218762,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:11.339668+00:00",
+      "updatedAt": "2026-11-29T02:09:52.403641+00:00",
       "fundamentalScore": 37,
       "attentionScore": 67,
       "gemScore": -30,
@@ -61104,8 +61398,8 @@
       "grossMargin": 25.323,
       "roic": 14.449487157529223,
       "roe": 20.552999,
-      "dividendYield": 0.75,
-      "institutionalOwnership": 37.819,
+      "dividendYield": 0.74,
+      "institutionalOwnership": 37.865,
       "shortInterest": 1.0474354222479456,
       "beta": 0.526,
       "analystCoverage": 41,
@@ -61114,7 +61408,7 @@
       "debtToEquity": 0.6735296184386199,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:13.654563+00:00",
+      "updatedAt": "2026-11-29T02:09:54.646187+00:00",
       "fundamentalScore": 34,
       "attentionScore": 73,
       "gemScore": -39,
@@ -61273,7 +61567,7 @@
       "roic": 38.13049630943215,
       "roe": 28.402,
       "dividendYield": 0.54,
-      "institutionalOwnership": 74.533,
+      "institutionalOwnership": 74.536,
       "shortInterest": 2.117358062871164,
       "beta": 0.852,
       "analystCoverage": 36,
@@ -61282,7 +61576,7 @@
       "debtToEquity": 0.23953300002793063,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:15.812201+00:00",
+      "updatedAt": "2026-11-29T02:09:56.823353+00:00",
       "fundamentalScore": 48,
       "attentionScore": 71,
       "gemScore": -23,
@@ -61433,8 +61727,8 @@
       "grossMargin": 50.590999999999994,
       "roic": 19.763361104247277,
       "roe": 29.609,
-      "dividendYield": 2.51,
-      "institutionalOwnership": 72.15599999999999,
+      "dividendYield": 2.52,
+      "institutionalOwnership": 72.15699599999999,
       "shortInterest": 1.180056041161742,
       "beta": 0.361,
       "analystCoverage": 23,
@@ -61443,7 +61737,7 @@
       "debtToEquity": 0.6476581424160056,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:17.881558+00:00",
+      "updatedAt": "2026-11-29T02:09:58.930064+00:00",
       "fundamentalScore": 49,
       "attentionScore": 60,
       "gemScore": -11,
@@ -61601,8 +61895,8 @@
       "grossMargin": 20.048,
       "roic": 11.445839206342045,
       "roe": 15.773000000000001,
-      "dividendYield": 2.68,
-      "institutionalOwnership": 89.757,
+      "dividendYield": 2.64,
+      "institutionalOwnership": 89.75800000000001,
       "shortInterest": 1.4453326111432248,
       "beta": 0.52,
       "analystCoverage": 26,
@@ -61611,7 +61905,7 @@
       "debtToEquity": 0.832950802252683,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:20.007796+00:00",
+      "updatedAt": "2026-11-29T02:10:01.019724+00:00",
       "fundamentalScore": 32,
       "attentionScore": 49,
       "gemScore": -17,
@@ -61768,8 +62062,8 @@
       "grossMargin": 67.77499999999999,
       "roic": 19.252593218659428,
       "roe": 20.018,
-      "dividendYield": 1.96,
-      "institutionalOwnership": 77.21000000000001,
+      "dividendYield": 1.95,
+      "institutionalOwnership": 77.211,
       "shortInterest": 0.7459108721301818,
       "beta": 0.2,
       "analystCoverage": 22,
@@ -61778,7 +62072,7 @@
       "debtToEquity": 0.5878176199352497,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:22.297498+00:00",
+      "updatedAt": "2026-11-29T02:10:03.153401+00:00",
       "fundamentalScore": 53,
       "attentionScore": 63,
       "gemScore": -10,
@@ -61915,7 +62209,7 @@
       "peRatio": 12.628915,
       "priceToSalesRatio": 4.4966297,
       "return3m": -9.241308063698773,
-      "return6m": 8.928327337314942,
+      "return6m": 8.928338549314049,
       "price": 322.9599914550781,
       "revenueCagrYears": 3,
       "revenueCagr5y": 12.497052294076493,
@@ -61929,8 +62223,8 @@
       "grossMargin": 0.0,
       "roic": null,
       "roe": 18.013,
-      "dividendYield": 2.08,
-      "institutionalOwnership": 75.517,
+      "dividendYield": 2.04,
+      "institutionalOwnership": 75.518996,
       "shortInterest": 0.8975806088665426,
       "beta": 1.02,
       "analystCoverage": 23,
@@ -61939,7 +62233,7 @@
       "debtToEquity": 1.379496631147948,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:24.483892+00:00",
+      "updatedAt": "2026-11-29T02:10:05.174926+00:00",
       "fundamentalScore": 24,
       "attentionScore": 61,
       "gemScore": -37,
@@ -61999,8 +62293,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -0.15649036319191545,
-          "score": 28.347870909725835,
+          "value": -0.156484757192362,
+          "score": 28.347878918296626,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -62083,7 +62377,7 @@
       "peRatio": 9.47279,
       "priceToSalesRatio": 2.947493,
       "return3m": -20.859503997997773,
-      "return6m": -3.9212889004544533,
+      "return6m": -3.9212817241907048,
       "price": 49.06999969482422,
       "revenueCagrYears": 3,
       "revenueCagr5y": 6.003133969580876,
@@ -62097,7 +62391,7 @@
       "grossMargin": 0.0,
       "roic": null,
       "roe": 10.73,
-      "dividendYield": 2.64,
+      "dividendYield": 2.61,
       "institutionalOwnership": 71.74299400000001,
       "shortInterest": 6.130249092921462e-06,
       "beta": 1.192,
@@ -62107,7 +62401,7 @@
       "debtToEquity": 1.2066362620076967,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:26.733052+00:00",
+      "updatedAt": "2026-11-29T02:10:07.320955+00:00",
       "fundamentalScore": 26,
       "attentionScore": 49,
       "gemScore": -23,
@@ -62167,8 +62461,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -12.390396449226113,
-          "score": 10.870862215391266,
+          "value": -12.39039286109424,
+          "score": 10.870867341293945,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -62258,8 +62552,8 @@
       "grossMargin": 81.28699999999999,
       "roic": null,
       "roe": 17.712,
-      "dividendYield": 2.5,
-      "institutionalOwnership": 75.104,
+      "dividendYield": 2.46,
+      "institutionalOwnership": 75.105006,
       "shortInterest": 2.243834263105683,
       "beta": 1.272,
       "analystCoverage": 21,
@@ -62268,7 +62562,7 @@
       "debtToEquity": 3.089892135838428,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:28.808883+00:00",
+      "updatedAt": "2026-11-29T02:10:09.410976+00:00",
       "fundamentalScore": 17,
       "attentionScore": 46,
       "gemScore": -29,
@@ -62426,8 +62720,8 @@
       "grossMargin": 30.064999999999998,
       "roic": 27.858327109783414,
       "roe": 50.165004,
-      "dividendYield": 0.59,
-      "institutionalOwnership": 80.56199600000001,
+      "dividendYield": 0.58,
+      "institutionalOwnership": 80.597,
       "shortInterest": 1.1916831768293583,
       "beta": 1.409,
       "analystCoverage": 21,
@@ -62436,7 +62730,7 @@
       "debtToEquity": 1.09733897306848,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:30.974754+00:00",
+      "updatedAt": "2026-11-29T02:10:11.874532+00:00",
       "fundamentalScore": 61,
       "attentionScore": 66,
       "gemScore": -5,
@@ -62593,8 +62887,8 @@
       "grossMargin": 29.542,
       "roic": 15.505483686396484,
       "roe": 56.135000000000005,
-      "dividendYield": 1.2,
-      "institutionalOwnership": 74.480003,
+      "dividendYield": 1.16,
+      "institutionalOwnership": 74.477,
       "shortInterest": 2.2190487940958796,
       "beta": 1.64,
       "analystCoverage": 26,
@@ -62603,7 +62897,7 @@
       "debtToEquity": 2.03255464865372,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:33.005350+00:00",
+      "updatedAt": "2026-11-29T02:10:14.163913+00:00",
       "fundamentalScore": 34,
       "attentionScore": 48,
       "gemScore": -14,
@@ -62761,8 +63055,8 @@
       "grossMargin": 29.808,
       "roic": 8.375707222988943,
       "roe": 15.528,
-      "dividendYield": 2.71,
-      "institutionalOwnership": 67.605,
+      "dividendYield": 2.67,
+      "institutionalOwnership": 67.706,
       "shortInterest": 1.0437673498935083,
       "beta": 0.141,
       "analystCoverage": 22,
@@ -62771,7 +63065,7 @@
       "debtToEquity": 0.16784637567177874,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:35.152159+00:00",
+      "updatedAt": "2026-11-29T02:10:16.189792+00:00",
       "fundamentalScore": 36,
       "attentionScore": 60,
       "gemScore": -24,
@@ -62922,8 +63216,8 @@
       "grossMargin": 44.384997999999996,
       "roic": 4.773070583971455,
       "roe": 13.852999999999998,
-      "dividendYield": 3.38,
-      "institutionalOwnership": 72.12000499999999,
+      "dividendYield": 3.35,
+      "institutionalOwnership": 72.121,
       "shortInterest": 1.1817608425519714,
       "beta": 0.453,
       "analystCoverage": 24,
@@ -62932,7 +63226,7 @@
       "debtToEquity": 0.21860016090104586,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:37.300552+00:00",
+      "updatedAt": "2026-11-29T02:10:18.343973+00:00",
       "fundamentalScore": 32,
       "attentionScore": 63,
       "gemScore": -31,
@@ -63090,8 +63384,8 @@
       "grossMargin": 16.594,
       "roic": 13.090238735877477,
       "roe": 11.66,
-      "dividendYield": 2.43,
-      "institutionalOwnership": 93.768996,
+      "dividendYield": 2.38,
+      "institutionalOwnership": 93.771005,
       "shortInterest": 3.7990561643291363,
       "beta": 0.792,
       "analystCoverage": 29,
@@ -63100,7 +63394,7 @@
       "debtToEquity": 0.44567007545290893,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:39.384249+00:00",
+      "updatedAt": "2026-11-29T02:10:20.481522+00:00",
       "fundamentalScore": 33,
       "attentionScore": 56,
       "gemScore": -23,
@@ -63258,8 +63552,8 @@
       "grossMargin": 47.864000000000004,
       "roic": 11.72938981761858,
       "roe": 17.723,
-      "dividendYield": 1.22,
-      "institutionalOwnership": 90.339,
+      "dividendYield": 1.2,
+      "institutionalOwnership": 90.386003,
       "shortInterest": 1.6149533786947414,
       "beta": 0.68,
       "analystCoverage": 27,
@@ -63268,7 +63562,7 @@
       "debtToEquity": 0.7339260033991372,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:41.438058+00:00",
+      "updatedAt": "2026-11-29T02:10:22.723363+00:00",
       "fundamentalScore": 46,
       "attentionScore": 62,
       "gemScore": -16,
@@ -63426,7 +63720,7 @@
       "grossMargin": 48.604,
       "roic": 16.853194142709587,
       "roe": 63.70099999999999,
-      "dividendYield": 0.89,
+      "dividendYield": 0.88,
       "institutionalOwnership": 84.80799999999999,
       "shortInterest": 2.665391940376924,
       "beta": 1.053,
@@ -63436,7 +63730,7 @@
       "debtToEquity": 2.8146488919818196,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:43.493227+00:00",
+      "updatedAt": "2026-11-29T02:10:24.957375+00:00",
       "fundamentalScore": 35,
       "attentionScore": 60,
       "gemScore": -25,
@@ -63580,7 +63874,7 @@
       "peRatio": 19.408226,
       "priceToSalesRatio": 6.180959,
       "return3m": 4.562806663394276,
-      "return6m": -0.18481096946692577,
+      "return6m": -0.18480202158978862,
       "price": 84.94999694824219,
       "revenueCagrYears": 3,
       "revenueCagr5y": 9.364770128221721,
@@ -63594,7 +63888,7 @@
       "grossMargin": 60.173,
       "roic": 5.440423294780042,
       "roe": 14.063999999999998,
-      "dividendYield": 2.92,
+      "dividendYield": 2.93,
       "institutionalOwnership": 87.838995,
       "shortInterest": 0.0007684619995104968,
       "beta": 0.6,
@@ -63604,7 +63898,7 @@
       "debtToEquity": 1.751007178435394,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:45.777904+00:00",
+      "updatedAt": "2026-11-29T02:10:27.104627+00:00",
       "fundamentalScore": 36,
       "attentionScore": 54,
       "gemScore": -18,
@@ -63664,8 +63958,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": 2.188997846963675,
-          "score": 31.698568352805246,
+          "value": 2.1890023209022433,
+          "score": 31.698574744146065,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -63763,7 +64057,7 @@
       "roic": 5.604657057992943,
       "roe": 11.897001,
       "dividendYield": 3.2,
-      "institutionalOwnership": 73.59700000000001,
+      "institutionalOwnership": 73.598,
       "shortInterest": 2.8558956429692537,
       "beta": 0.286,
       "analystCoverage": 20,
@@ -63772,7 +64066,7 @@
       "debtToEquity": 2.0567247889826743,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:47.900260+00:00",
+      "updatedAt": "2026-11-29T02:10:29.133136+00:00",
       "fundamentalScore": 37,
       "attentionScore": 55,
       "gemScore": -18,
@@ -63916,7 +64210,7 @@
       "peRatio": 35.239418,
       "priceToSalesRatio": 12.4755945,
       "return3m": -9.056203120979436,
-      "return6m": -10.164791202497653,
+      "return6m": -10.164781502299979,
       "price": 126.94999694824219,
       "revenueCagrYears": 3,
       "revenueCagr5y": 13.741104437395911,
@@ -63931,7 +64225,7 @@
       "roic": 3.681262539854769,
       "roe": 7.7090000000000005,
       "dividendYield": 3.37,
-      "institutionalOwnership": 99.283,
+      "institutionalOwnership": 99.28199599999999,
       "shortInterest": 1.8268843245699953,
       "beta": 1.294,
       "analystCoverage": 14,
@@ -63940,7 +64234,7 @@
       "debtToEquity": 0.6707727445801415,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:50.136059+00:00",
+      "updatedAt": "2026-11-29T02:10:31.209472+00:00",
       "fundamentalScore": 40,
       "attentionScore": 44,
       "gemScore": -4,
@@ -64000,8 +64294,8 @@
         {
           "id": "price-momentum",
           "label": "株価モメンタム",
-          "value": -9.610497161738545,
-          "score": 14.842146911802079,
+          "value": -9.610492311639707,
+          "score": 14.842153840514705,
           "detail": "3ヶ月と6ヶ月の騰落率"
         },
         {
@@ -64097,8 +64391,8 @@
       "grossMargin": 73.517,
       "roic": 9.028319525944665,
       "roe": 32.959998,
-      "dividendYield": 3.88,
-      "institutionalOwnership": 97.88900000000001,
+      "dividendYield": 3.87,
+      "institutionalOwnership": 97.89,
       "shortInterest": 1.3822060683487731,
       "beta": 0.842,
       "analystCoverage": 24,
@@ -64107,7 +64401,7 @@
       "debtToEquity": 12.310444900752909,
       "backlog": null,
       "backlogGrowth": null,
-      "updatedAt": "2026-11-28T03:23:52.169597+00:00",
+      "updatedAt": "2026-11-29T02:10:33.214007+00:00",
       "fundamentalScore": 37,
       "attentionScore": 52,
       "gemScore": -15,
